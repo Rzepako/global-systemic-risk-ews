@@ -1,0 +1,153 @@
+{
+  "status": "READY_FOR_SEVERITY_SCORE_ONCE_AUTHORIZATION",
+  "created_at": "2026-07-02T18:01:06.376232+00:00",
+  "models_fitted": false,
+  "severity_scored": false,
+  "checks": [
+    {
+      "check": "input hash: recovered_builder",
+      "pass": true,
+      "observed": "b6b819dd0d4a7dd3fb4f407bc9a54fae4dc5e8fbba8ce0fe089de8924613bfcf",
+      "expected": "b6b819dd0d4a7dd3fb4f407bc9a54fae4dc5e8fbba8ce0fe089de8924613bfcf"
+    },
+    {
+      "check": "input hash: accepted_severity_lock",
+      "pass": true,
+      "observed": "b894c2b84848d6b8279c15c69aab961b3e3e19971a13c495a3b0d9b734a0a059",
+      "expected": "b894c2b84848d6b8279c15c69aab961b3e3e19971a13c495a3b0d9b734a0a059"
+    },
+    {
+      "check": "input hash: binary_protocol",
+      "pass": true,
+      "observed": "f1e95bc5a1f05e452c4c0895718a3a169653d73e335856c8e2aa024a533d8e52",
+      "expected": "f1e95bc5a1f05e452c4c0895718a3a169653d73e335856c8e2aa024a533d8e52"
+    },
+    {
+      "check": "input hash: binary_evaluation_lock",
+      "pass": true,
+      "observed": "7bb37802c82aea0a52af1b32df92981c0b2927ed0bb66e6ab2479ca0a7c78f79",
+      "expected": "7bb37802c82aea0a52af1b32df92981c0b2927ed0bb66e6ab2479ca0a7c78f79"
+    },
+    {
+      "check": "input hash: snapshot_a_monthly_scores",
+      "pass": true,
+      "observed": "c1901ec3b1085b324eb35791c6479f942251ea882a7e9021ac5fc81779ab49f7",
+      "expected": "c1901ec3b1085b324eb35791c6479f942251ea882a7e9021ac5fc81779ab49f7"
+    },
+    {
+      "check": "input hash: snapshot_b_monthly_scores",
+      "pass": true,
+      "observed": "c3f727d9b5400d6f06e68678f2d1512c7b9074f876370b9e6138e0f362420a2b",
+      "expected": "c3f727d9b5400d6f06e68678f2d1512c7b9074f876370b9e6138e0f362420a2b"
+    },
+    {
+      "check": "input hash: feature_panel",
+      "pass": true,
+      "observed": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8",
+      "expected": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8"
+    },
+    {
+      "check": "input hash: target_policy",
+      "pass": true,
+      "observed": "2eb538a2f046c218fd27fb16405feec03a1f15817f8ee517051e6e51dd944271",
+      "expected": "2eb538a2f046c218fd27fb16405feec03a1f15817f8ee517051e6e51dd944271"
+    },
+    {
+      "check": "input hash: event_registry",
+      "pass": true,
+      "observed": "748985b25603e482b55ef708344a976544326a81c2215967e954ea3a40e169e0",
+      "expected": "748985b25603e482b55ef708344a976544326a81c2215967e954ea3a40e169e0"
+    },
+    {
+      "check": "accepted severity identity",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_A constructible without fitting",
+      "pass": true,
+      "train_rows": 115,
+      "score_rows": 245,
+      "h12_positive": 48
+    },
+    {
+      "check": "SNAPSHOT_A holdout event labels excluded from fit",
+      "pass": true,
+      "fit_events": [
+        "EVT_GLB_1982_LATAM_DEBT",
+        "EVT_GLB_1990_NORDIC_BANKING",
+        "EVT_GLB_1994_TEQUILA",
+        "EVT_GLB_1997_ASIAN"
+      ],
+      "holdout_events": [
+        "EVT_GLB_2007_GFC",
+        "EVT_GLB_2010_EURO_DEBT",
+        "EVT_GLB_2023_BANK_STRESS"
+      ]
+    },
+    {
+      "check": "SNAPSHOT_B constructible without fitting",
+      "pass": true,
+      "train_rows": 163,
+      "score_rows": 221,
+      "h12_positive": 60
+    },
+    {
+      "check": "SNAPSHOT_B holdout event labels excluded from fit",
+      "pass": true,
+      "fit_events": [
+        "EVT_GLB_1982_LATAM_DEBT",
+        "EVT_GLB_1990_NORDIC_BANKING",
+        "EVT_GLB_1994_TEQUILA",
+        "EVT_GLB_1997_ASIAN",
+        "EVT_GLB_2007_GFC"
+      ],
+      "holdout_events": [
+        "EVT_GLB_2010_EURO_DEBT",
+        "EVT_GLB_2023_BANK_STRESS"
+      ]
+    },
+    {
+      "check": "predictive feature denylist",
+      "pass": true,
+      "feature_columns": [
+        "v01_change_risk_mean",
+        "v02_change_risk_mean",
+        "v03_change_risk_mean",
+        "v04_change_risk_mean",
+        "v05_change_risk_mean",
+        "v06_change_risk_mean",
+        "v07_change_risk_mean",
+        "v09_change_risk_mean",
+        "v11_change_risk_mean",
+        "v12_change_risk_mean"
+      ]
+    },
+    {
+      "check": "fixed threshold and no tournament",
+      "pass": true
+    },
+    {
+      "check": "future output schema locked",
+      "pass": true
+    }
+  ],
+  "details": {
+    "SNAPSHOT_A": {
+      "train_rows": 115,
+      "score_rows": 245,
+      "h12_class_counts": {
+        "positive": 48,
+        "negative": 67
+      }
+    },
+    "SNAPSHOT_B": {
+      "train_rows": 163,
+      "score_rows": 221,
+      "h12_class_counts": {
+        "positive": 60,
+        "negative": 103
+      }
+    }
+  },
+  "future_command": "python run04_severity_v22_exact_runner_v1.py --mode execute-score-once --authorization \"AKCEPTUJE RUN04 SEVERITY V22 SCORE-ONCE V1\""
+}

@@ -1,0 +1,3 @@
+snapshot,feature_panel_path,sha256,rows,columns,v18_columns,full_scenario_name
+SNAPSHOT_A,data/features/variable_directional_v1_A.pkl,22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8,732,108,0,FULL_SNAPSHOT_AVAILABLE
+SNAPSHOT_B,data/features/variable_directional_v1_B.pkl,0958a8fc68613bf46afdc3f4ecb39d89da1fe1cccf708ee4587bc7e3c75eb2bb,732,120,6,FULL_SNAPSHOT_AVAILABLE

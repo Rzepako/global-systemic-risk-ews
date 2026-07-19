@@ -1,0 +1,296 @@
+{
+  "status": "READY_FOR_TRAINING_SIDE_SIGNATURE_PREP_AUTHORIZATION",
+  "created_at": "2026-07-02T20:04:15.881746+00:00",
+  "signature_prep_executed": false,
+  "holdout_predictions_created": false,
+  "checks": [
+    {
+      "check": "input hash: snapshot_a_model",
+      "pass": true,
+      "expected": "38874f36d768e8694318b3a1346284eea7f2aa0aabd3d9f6b218929f52faa17e",
+      "observed": "38874f36d768e8694318b3a1346284eea7f2aa0aabd3d9f6b218929f52faa17e"
+    },
+    {
+      "check": "input hash: snapshot_b_model",
+      "pass": true,
+      "expected": "fe3cc3b2634dcc2a0ff1b46d776375d186830c1b58955d1d442b3971af6bf44d",
+      "observed": "fe3cc3b2634dcc2a0ff1b46d776375d186830c1b58955d1d442b3971af6bf44d"
+    },
+    {
+      "check": "input hash: feature_panel",
+      "pass": true,
+      "expected": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8",
+      "observed": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8"
+    },
+    {
+      "check": "input hash: target_policy",
+      "pass": true,
+      "expected": "2eb538a2f046c218fd27fb16405feec03a1f15817f8ee517051e6e51dd944271",
+      "observed": "2eb538a2f046c218fd27fb16405feec03a1f15817f8ee517051e6e51dd944271"
+    },
+    {
+      "check": "input hash: event_registry",
+      "pass": true,
+      "expected": "748985b25603e482b55ef708344a976544326a81c2215967e954ea3a40e169e0",
+      "observed": "748985b25603e482b55ef708344a976544326a81c2215967e954ea3a40e169e0"
+    },
+    {
+      "check": "input hash: binary_protocol",
+      "pass": true,
+      "expected": "f1e95bc5a1f05e452c4c0895718a3a169653d73e335856c8e2aa024a533d8e52",
+      "observed": "f1e95bc5a1f05e452c4c0895718a3a169653d73e335856c8e2aa024a533d8e52"
+    },
+    {
+      "check": "input hash: binary_evaluation",
+      "pass": true,
+      "expected": "7bb37802c82aea0a52af1b32df92981c0b2927ed0bb66e6ab2479ca0a7c78f79",
+      "observed": "7bb37802c82aea0a52af1b32df92981c0b2927ed0bb66e6ab2479ca0a7c78f79"
+    },
+    {
+      "check": "input hash: severity_score_once",
+      "pass": true,
+      "expected": "1bd223e95605cce17059a68c66d36a4e3be221aa8b437ec587d71181ef17fbe7",
+      "observed": "1bd223e95605cce17059a68c66d36a4e3be221aa8b437ec587d71181ef17fbe7"
+    },
+    {
+      "check": "input hash: transmission_score_once",
+      "pass": true,
+      "expected": "ecb13ad30554e10407a204ce2ece1b1af4d0d4f7f1466b88472ce402bedd9c1b",
+      "observed": "ecb13ad30554e10407a204ce2ece1b1af4d0d4f7f1466b88472ce402bedd9c1b"
+    },
+    {
+      "check": "input hash: recovered_materialization_builder",
+      "pass": true,
+      "expected": "130d6c93e4b991eadf4b6bde9e88ec886ec41515f12f2151f2d775f5766a46c7",
+      "observed": "130d6c93e4b991eadf4b6bde9e88ec886ec41515f12f2151f2d775f5766a46c7"
+    },
+    {
+      "check": "input hash: training_side_audit",
+      "pass": true,
+      "expected": "6a924ef8e6e57f5ab98e0f4f984eba7061c318666d4d80fe64d5d5cf3e911541",
+      "observed": "6a924ef8e6e57f5ab98e0f4f984eba7061c318666d4d80fe64d5d5cf3e911541"
+    },
+    {
+      "check": "SNAPSHOT_A fitted preprocessing present",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_1990_NORDIC_BANKING locked design dimensions",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_1990_NORDIC_BANKING standardized cells finite",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_1990_NORDIC_BANKING contributions finite",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_1990_NORDIC_BANKING frozen binary signal months available",
+      "pass": true,
+      "signal_months": 8
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_1994_TEQUILA locked design dimensions",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_1994_TEQUILA standardized cells finite",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_1994_TEQUILA contributions finite",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_1994_TEQUILA frozen binary signal months available",
+      "pass": true,
+      "signal_months": 4
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_1997_ASIAN locked design dimensions",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_1997_ASIAN standardized cells finite",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_1997_ASIAN contributions finite",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_1997_ASIAN frozen binary signal months available",
+      "pass": true,
+      "signal_months": 2
+    },
+    {
+      "check": "SNAPSHOT_B fitted preprocessing present",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_1990_NORDIC_BANKING locked design dimensions",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_1990_NORDIC_BANKING standardized cells finite",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_1990_NORDIC_BANKING contributions finite",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_1990_NORDIC_BANKING frozen binary signal months available",
+      "pass": true,
+      "signal_months": 14
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_1994_TEQUILA locked design dimensions",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_1994_TEQUILA standardized cells finite",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_1994_TEQUILA contributions finite",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_1994_TEQUILA frozen binary signal months available",
+      "pass": true,
+      "signal_months": 6
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_1997_ASIAN locked design dimensions",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_1997_ASIAN standardized cells finite",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_1997_ASIAN contributions finite",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_1997_ASIAN frozen binary signal months available",
+      "pass": true,
+      "signal_months": 7
+    },
+    {
+      "check": "both accepted prototype classes represented",
+      "pass": true,
+      "classes": [
+        "INSTITUTIONAL_BALANCE_LED",
+        "MARKET_LED"
+      ]
+    },
+    {
+      "check": "prototype event allowlist exact",
+      "pass": true
+    },
+    {
+      "check": "historical OOF signatures disabled",
+      "pass": true
+    },
+    {
+      "check": "forbidden predictive inputs absent",
+      "pass": true,
+      "intersection": []
+    },
+    {
+      "check": "runner scope excludes holdout predictions",
+      "pass": true
+    }
+  ],
+  "accounting": [
+    {
+      "snapshot": "SNAPSHOT_A",
+      "event_id": "EVT_GLB_1990_NORDIC_BANKING",
+      "h24_start": "1988-07-01",
+      "h24_end": "1990-06-01",
+      "h24_months": 24,
+      "design_features": 6,
+      "standardized_cells": 144,
+      "standardized_finite": 144,
+      "contribution_cells": 144,
+      "contribution_finite": 144,
+      "signal_months": 8,
+      "training_cdf_n": 115
+    },
+    {
+      "snapshot": "SNAPSHOT_A",
+      "event_id": "EVT_GLB_1994_TEQUILA",
+      "h24_start": "1992-12-01",
+      "h24_end": "1994-11-01",
+      "h24_months": 24,
+      "design_features": 6,
+      "standardized_cells": 144,
+      "standardized_finite": 144,
+      "contribution_cells": 144,
+      "contribution_finite": 144,
+      "signal_months": 4,
+      "training_cdf_n": 115
+    },
+    {
+      "snapshot": "SNAPSHOT_A",
+      "event_id": "EVT_GLB_1997_ASIAN",
+      "h24_start": "1995-07-01",
+      "h24_end": "1997-06-01",
+      "h24_months": 24,
+      "design_features": 6,
+      "standardized_cells": 144,
+      "standardized_finite": 144,
+      "contribution_cells": 144,
+      "contribution_finite": 144,
+      "signal_months": 2,
+      "training_cdf_n": 115
+    },
+    {
+      "snapshot": "SNAPSHOT_B",
+      "event_id": "EVT_GLB_1990_NORDIC_BANKING",
+      "h24_start": "1988-07-01",
+      "h24_end": "1990-06-01",
+      "h24_months": 24,
+      "design_features": 6,
+      "standardized_cells": 144,
+      "standardized_finite": 144,
+      "contribution_cells": 144,
+      "contribution_finite": 144,
+      "signal_months": 14,
+      "training_cdf_n": 163
+    },
+    {
+      "snapshot": "SNAPSHOT_B",
+      "event_id": "EVT_GLB_1994_TEQUILA",
+      "h24_start": "1992-12-01",
+      "h24_end": "1994-11-01",
+      "h24_months": 24,
+      "design_features": 6,
+      "standardized_cells": 144,
+      "standardized_finite": 144,
+      "contribution_cells": 144,
+      "contribution_finite": 144,
+      "signal_months": 6,
+      "training_cdf_n": 163
+    },
+    {
+      "snapshot": "SNAPSHOT_B",
+      "event_id": "EVT_GLB_1997_ASIAN",
+      "h24_start": "1995-07-01",
+      "h24_end": "1997-06-01",
+      "h24_months": 24,
+      "design_features": 6,
+      "standardized_cells": 144,
+      "standardized_finite": 144,
+      "contribution_cells": 144,
+      "contribution_finite": 144,
+      "signal_months": 7,
+      "training_cdf_n": 163
+    }
+  ],
+  "future_command": "python run04_materialization_training_side_signature_prep_runner_v1.py --mode execute-signature-prep --authorization \"AKCEPTUJE RUN04 TRAINING SIDE SIGNATURE PREP V1\""
+}

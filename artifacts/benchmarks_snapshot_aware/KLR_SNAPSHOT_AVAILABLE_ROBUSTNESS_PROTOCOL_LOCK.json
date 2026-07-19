@@ -1,0 +1,13 @@
+{
+  "status": "LOCKED_AND_EXECUTED_SNAPSHOT_AWARE_KLR_ROBUSTNESS_RERUN",
+  "seed": 20260713,
+  "null_repetitions": 500,
+  "feature_policy": "FULL_SNAPSHOT_AVAILABLE uses A=108, B=120",
+  "algorithm": "per-feature q80/85/90/95 minimizes training noise-to-signal; inverse-NTS composite; training CDF; threshold .675",
+  "protocol_sha256": "f1e95bc5a1f05e452c4c0895718a3a169653d73e335856c8e2aa024a533d8e52",
+  "feature_panel_sha256": {
+    "SNAPSHOT_A": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8",
+    "SNAPSHOT_B": "0958a8fc68613bf46afdc3f4ecb39d89da1fe1cccf708ee4587bc7e3c75eb2bb"
+  },
+  "holdout_tuning": false
+}

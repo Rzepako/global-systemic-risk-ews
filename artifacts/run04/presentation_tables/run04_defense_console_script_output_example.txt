@@ -1,0 +1,83 @@
+﻿====================================================================
+RUN04 GLOBAL EARLY WARNING SYSTEM: FINAL PIPELINE PRESENTATION
+====================================================================
+
+1. What was frozen?
+   Logistic elastic-net watch architecture, market/banking change features,
+   top-pair interactions, binary threshold 0.675, severity threshold 0.700,
+   coefficient-based attribution and prototype-cosine materialization.
+
+2. What was tested chronologically?
+   Snapshot A: pre-GFC fit; tests GFC, Euro Debt and 2023 bank stress.
+   Snapshot B: post-GFC information update; tests Euro Debt and 2023 bank stress.
+
+3. Binary watch layer
+   Purpose: rare, low-burden early warnings. Monthly F1 is secondary to event coverage.
+   SNAPSHOT_A:
+   - GFC: hit, lead 13.0 months
+   - Euro Debt: miss
+   - 2023 Bank Stress: hit, lead 3.0 months
+   SNAPSHOT_B:
+   - Euro Debt: hit, lead 7 months
+   - 2023 Bank Stress: hit, lead 3 months
+
+4. Severity alert layer
+   Purpose: suppress weaker watch signals and retain only higher-intensity alerts.
+   SNAPSHOT_A: watches 6 -> alerts 3; false months 2 -> 1; event coverage 0.667 -> 0.667
+   SNAPSHOT_B: watches 11 -> alerts 4; false months 6 -> 1; event coverage 1.000 -> 1.000
+   - SNAPSHOT_A GFC: alert hit, lead 4 months
+   - SNAPSHOT_A Euro Debt: alert miss
+   - SNAPSHOT_A 2023 Bank Stress: alert hit, lead 3 months
+   - SNAPSHOT_B Euro Debt: alert hit, lead 7 months
+   - SNAPSHOT_B 2023 Bank Stress: alert hit, lead 3 months
+
+5. Transmission attribution layer
+   Purpose: post-hoc explanation, not supervised channel prediction or causal proof.
+   SNAPSHOT_A: dominant event-level attribution = market; channels = market, market
+   SNAPSHOT_B: dominant event-level attribution = mixed; channels = mixed, mixed
+
+6. Materialization prototype-cosine layer
+   SNAPSHOT_A:
+   - GFC: MARKET_LED (cos market 0.608, institutional 0.553)
+   - Euro Debt: not evaluable event-level (no eligible watch)
+   - 2023 Bank Stress: MARKET_LED (cos market 0.379, institutional 0.310)
+   SNAPSHOT_B:
+   - Euro Debt: INSTITUTIONAL_BALANCE_LED (cos market 0.157, institutional 0.811)
+   - 2023 Bank Stress: INSTITUTIONAL_BALANCE_LED (cos market 0.215, institutional 0.472)
+   Caution: only three training prototypes; institutional class has one source event.
+
+7. Contamination audit
+   Full pipeline: PIPELINE_CLEAN_NO_OOF_DATA_CONTAMINATION
+   - binary_watch: CLEAN_NO_OOF_DATA_CONTAMINATION
+   - severity_alert: CLEAN_NO_OOF_DATA_CONTAMINATION
+   - transmission_attribution: CLEAN_NO_OOF_DATA_CONTAMINATION
+   - training_side_prototypes: CLEAN_NO_OOF_DATA_CONTAMINATION
+   - materialization: CLEAN_NO_OOF_DATA_CONTAMINATION
+   - cross_layer_pipeline_order: CLEAN_NO_OOF_DATA_CONTAMINATION
+   OOF supplied architecture/model-selection history and fixed logic only.
+   No OOF-derived predictions, contributions or signatures entered Run04 execution.
+
+8. Claim ceiling
+   - Binary watch: allowed: frozen chronological validation of a previously selected binary watch architecture | forbidden: untouched independent external validation
+   - Severity alert: allowed: frozen score-once chronological alert-layer audit | forbidden: threshold optimized on holdout
+   - Transmission attribution: allowed: post-hoc attribution of locked Run04 model decisions | forbidden: supervised prediction or causal identification of transmission channel
+   - Training-side prototypes: allowed: chronological training-side prototype construction in frozen snapshot model space | forbidden: independent validation evidence for prototype classes
+   - Materialization: allowed: prototype-cosine holdout application using training-side prototypes | forbidden: fully independent validation of materialization taxonomy
+
+9. Final thesis interpretation
+   Run04 is a frozen chronological validation of a previously selected
+   architecture. It supports event-level early-warning and interpretability
+   claims, but not untouched independent
+   external validation or causal channel identification.
+
+10. Compact ML metrics appendix
+   Monthly F1 is not the central operating objective of this EWS. The system is
+   evaluated primarily as a rare event-level warning and alert pipeline with low signal burden.
+   layer       snapshot     precision recall  F1     bal.acc MCC    PR-AUC ROC-AUC rate   event recall
+   binary_watch SNAPSHOT_A   0.667     0.083  0.148  0.526   0.116  0.454  0.458   0.053  0.667
+   severity_alert SNAPSHOT_A   0.667     0.042  0.078  0.513   0.081  0.533  0.566   0.027  0.667
+   binary_watch SNAPSHOT_B   0.455     0.217  0.294  0.563   0.166  0.289  0.486   0.125  1.000
+   severity_alert SNAPSHOT_B   0.750     0.130  0.222  0.558   0.243  0.462  0.674   0.045  1.000
+   Transmission is attribution, not an ML endpoint. Materialization accuracy is
+   not reported because reference classes were not joined to final predictions.
+====================================================================

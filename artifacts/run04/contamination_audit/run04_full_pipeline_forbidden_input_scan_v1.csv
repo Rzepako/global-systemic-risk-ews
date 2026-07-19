@@ -1,0 +1,79 @@
+﻿layer,forbidden_input,scan_result,predictive_contamination,evidence_or_justification
+binary_watch,Run03 OOF monthly predictions/scores,ABSENT_EXECUTION_PATH,NO,"OOF top CSV is read by binary dry audit only, never execute-score-once."
+binary_watch,Run03 OOF severity scores/classes,ABSENT,NO,Severity is freshly reconstructed from Run04 inputs.
+binary_watch,Run03 OOF transmission labels/contributions,ABSENT,NO,Transmission uses Run04 joblibs and feature values.
+binary_watch,Run03 OOF event/prototype signatures,ABSENT,NO,Training-side signatures are reconstructed from Run04 models.
+binary_watch,holdout/future labels before prediction,ABSENT,NO,Holdout IDs/onsets define windows only; classes are not supplied.
+binary_watch,event_id/event_name as predictive feature,PRESENT_METADATA_ONLY,NO,"Used for grouping/evaluation, excluded from vectors."
+binary_watch,target/label/onset/lead/future as predictive feature,PRESENT_METADATA_ONLY,NO,Calendar and H24 boundaries only; absent from feature vectors.
+binary_watch,severity_class as downstream predictive input,ABSENT,NO,Severity class is output only.
+binary_watch,primary_transmission_channel as materialization input,ABSENT,NO,Output only; not consumed by signature runners.
+binary_watch,transmission label as materialization input,ABSENT,NO,Materialization reconstructs numeric contribution space independently.
+binary_watch,materialization_class as feature,PRESENT_METADATA_ONLY,NO,Prototype membership metadata excluded by META/signature column selection.
+binary_watch,INSTITUTIONAL_BALANCE_SHEET_LED final class,ABSENT,NO,Final predictions contain only allowed class names.
+binary_watch,later-layer output feeding earlier layer,ABSENT,NO,No reverse edge in runner execution paths.
+severity_alert,Run03 OOF monthly predictions/scores,ABSENT_EXECUTION_PATH,NO,"OOF top CSV is read by binary dry audit only, never execute-score-once."
+severity_alert,Run03 OOF severity scores/classes,ABSENT,NO,Severity is freshly reconstructed from Run04 inputs.
+severity_alert,Run03 OOF transmission labels/contributions,ABSENT,NO,Transmission uses Run04 joblibs and feature values.
+severity_alert,Run03 OOF event/prototype signatures,ABSENT,NO,Training-side signatures are reconstructed from Run04 models.
+severity_alert,holdout/future labels before prediction,ABSENT,NO,Holdout IDs/onsets define windows only; classes are not supplied.
+severity_alert,event_id/event_name as predictive feature,PRESENT_METADATA_ONLY,NO,"Used for grouping/evaluation, excluded from vectors."
+severity_alert,target/label/onset/lead/future as predictive feature,PRESENT_METADATA_ONLY,NO,Calendar and H24 boundaries only; absent from feature vectors.
+severity_alert,severity_class as downstream predictive input,ABSENT,NO,Severity class is output only.
+severity_alert,primary_transmission_channel as materialization input,ABSENT,NO,Output only; not consumed by signature runners.
+severity_alert,transmission label as materialization input,ABSENT,NO,Materialization reconstructs numeric contribution space independently.
+severity_alert,materialization_class as feature,PRESENT_METADATA_ONLY,NO,Prototype membership metadata excluded by META/signature column selection.
+severity_alert,INSTITUTIONAL_BALANCE_SHEET_LED final class,ABSENT,NO,Final predictions contain only allowed class names.
+severity_alert,later-layer output feeding earlier layer,ABSENT,NO,No reverse edge in runner execution paths.
+transmission_attribution,Run03 OOF monthly predictions/scores,ABSENT_EXECUTION_PATH,NO,"OOF top CSV is read by binary dry audit only, never execute-score-once."
+transmission_attribution,Run03 OOF severity scores/classes,ABSENT,NO,Severity is freshly reconstructed from Run04 inputs.
+transmission_attribution,Run03 OOF transmission labels/contributions,ABSENT,NO,Transmission uses Run04 joblibs and feature values.
+transmission_attribution,Run03 OOF event/prototype signatures,ABSENT,NO,Training-side signatures are reconstructed from Run04 models.
+transmission_attribution,holdout/future labels before prediction,ABSENT,NO,Holdout IDs/onsets define windows only; classes are not supplied.
+transmission_attribution,event_id/event_name as predictive feature,PRESENT_METADATA_ONLY,NO,"Used for grouping/evaluation, excluded from vectors."
+transmission_attribution,target/label/onset/lead/future as predictive feature,PRESENT_METADATA_ONLY,NO,Calendar and H24 boundaries only; absent from feature vectors.
+transmission_attribution,severity_class as downstream predictive input,ABSENT,NO,Severity class is output only.
+transmission_attribution,primary_transmission_channel as materialization input,ABSENT,NO,Output only; not consumed by signature runners.
+transmission_attribution,transmission label as materialization input,ABSENT,NO,Materialization reconstructs numeric contribution space independently.
+transmission_attribution,materialization_class as feature,PRESENT_METADATA_ONLY,NO,Prototype membership metadata excluded by META/signature column selection.
+transmission_attribution,INSTITUTIONAL_BALANCE_SHEET_LED final class,ABSENT,NO,Final predictions contain only allowed class names.
+transmission_attribution,later-layer output feeding earlier layer,ABSENT,NO,No reverse edge in runner execution paths.
+training_side_prototypes,Run03 OOF monthly predictions/scores,ABSENT_EXECUTION_PATH,NO,"OOF top CSV is read by binary dry audit only, never execute-score-once."
+training_side_prototypes,Run03 OOF severity scores/classes,ABSENT,NO,Severity is freshly reconstructed from Run04 inputs.
+training_side_prototypes,Run03 OOF transmission labels/contributions,ABSENT,NO,Transmission uses Run04 joblibs and feature values.
+training_side_prototypes,Run03 OOF event/prototype signatures,ABSENT,NO,Training-side signatures are reconstructed from Run04 models.
+training_side_prototypes,holdout/future labels before prediction,ABSENT,NO,Holdout IDs/onsets define windows only; classes are not supplied.
+training_side_prototypes,event_id/event_name as predictive feature,PRESENT_METADATA_ONLY,NO,"Used for grouping/evaluation, excluded from vectors."
+training_side_prototypes,target/label/onset/lead/future as predictive feature,PRESENT_METADATA_ONLY,NO,Calendar and H24 boundaries only; absent from feature vectors.
+training_side_prototypes,severity_class as downstream predictive input,ABSENT,NO,Severity class is output only.
+training_side_prototypes,primary_transmission_channel as materialization input,ABSENT,NO,Output only; not consumed by signature runners.
+training_side_prototypes,transmission label as materialization input,ABSENT,NO,Materialization reconstructs numeric contribution space independently.
+training_side_prototypes,materialization_class as feature,PRESENT_METADATA_ONLY,NO,Prototype membership metadata excluded by META/signature column selection.
+training_side_prototypes,INSTITUTIONAL_BALANCE_SHEET_LED final class,ABSENT,NO,Final predictions contain only allowed class names.
+training_side_prototypes,later-layer output feeding earlier layer,ABSENT,NO,No reverse edge in runner execution paths.
+materialization,Run03 OOF monthly predictions/scores,ABSENT_EXECUTION_PATH,NO,"OOF top CSV is read by binary dry audit only, never execute-score-once."
+materialization,Run03 OOF severity scores/classes,ABSENT,NO,Severity is freshly reconstructed from Run04 inputs.
+materialization,Run03 OOF transmission labels/contributions,ABSENT,NO,Transmission uses Run04 joblibs and feature values.
+materialization,Run03 OOF event/prototype signatures,ABSENT,NO,Training-side signatures are reconstructed from Run04 models.
+materialization,holdout/future labels before prediction,ABSENT,NO,Holdout IDs/onsets define windows only; classes are not supplied.
+materialization,event_id/event_name as predictive feature,PRESENT_METADATA_ONLY,NO,"Used for grouping/evaluation, excluded from vectors."
+materialization,target/label/onset/lead/future as predictive feature,PRESENT_METADATA_ONLY,NO,Calendar and H24 boundaries only; absent from feature vectors.
+materialization,severity_class as downstream predictive input,ABSENT,NO,Severity class is output only.
+materialization,primary_transmission_channel as materialization input,ABSENT,NO,Output only; not consumed by signature runners.
+materialization,transmission label as materialization input,ABSENT,NO,Materialization reconstructs numeric contribution space independently.
+materialization,materialization_class as feature,PRESENT_METADATA_ONLY,NO,Prototype membership metadata excluded by META/signature column selection.
+materialization,INSTITUTIONAL_BALANCE_SHEET_LED final class,ABSENT,NO,Final predictions contain only allowed class names.
+materialization,later-layer output feeding earlier layer,ABSENT,NO,No reverse edge in runner execution paths.
+cross_layer,Run03 OOF monthly predictions/scores,ABSENT_EXECUTION_PATH,NO,"OOF top CSV is read by binary dry audit only, never execute-score-once."
+cross_layer,Run03 OOF severity scores/classes,ABSENT,NO,Severity is freshly reconstructed from Run04 inputs.
+cross_layer,Run03 OOF transmission labels/contributions,ABSENT,NO,Transmission uses Run04 joblibs and feature values.
+cross_layer,Run03 OOF event/prototype signatures,ABSENT,NO,Training-side signatures are reconstructed from Run04 models.
+cross_layer,holdout/future labels before prediction,ABSENT,NO,Holdout IDs/onsets define windows only; classes are not supplied.
+cross_layer,event_id/event_name as predictive feature,PRESENT_METADATA_ONLY,NO,"Used for grouping/evaluation, excluded from vectors."
+cross_layer,target/label/onset/lead/future as predictive feature,PRESENT_METADATA_ONLY,NO,Calendar and H24 boundaries only; absent from feature vectors.
+cross_layer,severity_class as downstream predictive input,ABSENT,NO,Severity class is output only.
+cross_layer,primary_transmission_channel as materialization input,ABSENT,NO,Output only; not consumed by signature runners.
+cross_layer,transmission label as materialization input,ABSENT,NO,Materialization reconstructs numeric contribution space independently.
+cross_layer,materialization_class as feature,PRESENT_METADATA_ONLY,NO,Prototype membership metadata excluded by META/signature column selection.
+cross_layer,INSTITUTIONAL_BALANCE_SHEET_LED final class,ABSENT,NO,Final predictions contain only allowed class names.
+cross_layer,later-layer output feeding earlier layer,ABSENT,NO,No reverse edge in runner execution paths.

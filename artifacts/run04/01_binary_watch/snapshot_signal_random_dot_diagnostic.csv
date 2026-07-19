@@ -1,0 +1,3 @@
+snapshot,diagnostic_only,random_seed,simulations,eligible_months,eligible_signals_placed,positive_months,observed_positive_month_hits,observed_event_coverage,tested_event_count,random_mean_positive_month_hits,random_mean_event_coverage,diagnostic_probability_positive_hits_ge_observed,diagnostic_probability_event_coverage_ge_observed,diagnostic_probability_joint_ge_observed,interpretation_limit
+SNAPSHOT_A,True,20260702,100000,113,6,48,4,2,3,2.54623,1.75891,0.21032,0.64436,0.19848,Monte Carlo random-dot diagnostic; not a formal p-value.
+SNAPSHOT_B,True,20260703,100000,88,11,23,5,2,2,2.87534,1.59063,0.11925,0.61762,0.11274,Monte Carlo random-dot diagnostic; not a formal p-value.

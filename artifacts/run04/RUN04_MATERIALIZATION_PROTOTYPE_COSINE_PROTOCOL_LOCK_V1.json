@@ -1,0 +1,161 @@
+{
+  "protocol_id": "RUN04_MATERIALIZATION_PROTOTYPE_COSINE_PROTOCOL_LOCK_V1",
+  "status": "LOCKED_AWAITING_MATERIALIZATION_SCORE_ONCE_AUTHORIZATION",
+  "created_at": "2026-07-02T00:00:00+02:00",
+  "identity": {
+    "head": "event_signature_prototype_cosine",
+    "classes": [
+      "MARKET_LED",
+      "INSTITUTIONAL_BALANCE_LED"
+    ],
+    "forbidden_final_class": "INSTITUTIONAL_BALANCE_SHEET_LED"
+  },
+  "inputs": {
+    "training_side_prep_lock": {
+      "path": "artifacts/run04/04_materialization_prototypes/RUN04_MATERIALIZATION_TRAINING_SIDE_SIGNATURE_PREP_LOCK.json",
+      "sha256": "fc6445e491a66e77fd9e2579f0beb0b4e052a388eb2b9df976141a82bc02c181"
+    },
+    "prototype_signatures": {
+      "path": "artifacts/run04/04_materialization_prototypes/run04_training_side_prototype_signatures.csv",
+      "sha256": "e7046e760f9fb1fbfbd294f7105a6a4454d1f671c70dc449eb855132a6681550"
+    },
+    "prototype_contributions": {
+      "path": "artifacts/run04/04_materialization_prototypes/run04_training_side_prototype_contributions_long.csv",
+      "sha256": "27424cd80fc17941377e3a9b3667ddda630dd5a3c7bf5d55d61c09b8960540a9"
+    },
+    "prototype_windows": {
+      "path": "artifacts/run04/04_materialization_prototypes/run04_training_side_prototype_event_windows.csv",
+      "sha256": "8d79fde5eb3603574e847603f71de7c3ad126e23b63caf2cbbcf69cd88fd5554"
+    },
+    "snapshot_a_model": {
+      "path": "artifacts/run04/01_binary_watch/snapshot_a_model.joblib",
+      "sha256": "38874f36d768e8694318b3a1346284eea7f2aa0aabd3d9f6b218929f52faa17e"
+    },
+    "snapshot_b_model": {
+      "path": "artifacts/run04/01_binary_watch/snapshot_b_model.joblib",
+      "sha256": "fe3cc3b2634dcc2a0ff1b46d776375d186830c1b58955d1d442b3971af6bf44d"
+    },
+    "binary_score_once_lock": {
+      "path": "artifacts/run04/01_binary_watch/RUN04_SCORE_ONCE_EVALUATION_LOCK.json",
+      "sha256": "7bb37802c82aea0a52af1b32df92981c0b2927ed0bb66e6ab2479ca0a7c78f79"
+    },
+    "severity_score_once_lock": {
+      "path": "artifacts/run04/02_severity_alert/RUN04_SEVERITY_V22_SCORE_ONCE_LOCK.json",
+      "sha256": "1bd223e95605cce17059a68c66d36a4e3be221aa8b437ec587d71181ef17fbe7"
+    },
+    "transmission_score_once_lock": {
+      "path": "artifacts/run04/03_transmission_attribution/RUN04_TRANSMISSION_ATTRIBUTION_SCORE_ONCE_LOCK.json",
+      "sha256": "ecb13ad30554e10407a204ce2ece1b1af4d0d4f7f1466b88472ce402bedd9c1b"
+    },
+    "recovered_materialization_builder": {
+      "path": "scripts/selection_materialization_architecture.py",
+      "sha256": "130d6c93e4b991eadf4b6bde9e88ec886ec41515f12f2151f2d775f5766a46c7"
+    },
+    "feature_panel": {
+      "path": "data/features/variable_directional_v1_A.pkl",
+      "sha256": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8"
+    }
+  },
+  "prototype_event_ids": [
+    "EVT_GLB_1990_NORDIC_BANKING",
+    "EVT_GLB_1994_TEQUILA",
+    "EVT_GLB_1997_ASIAN"
+  ],
+  "prototype_centroids": {
+    "MARKET_LED": [
+      "EVT_GLB_1994_TEQUILA",
+      "EVT_GLB_1997_ASIAN"
+    ],
+    "INSTITUTIONAL_BALANCE_LED": [
+      "EVT_GLB_1990_NORDIC_BANKING"
+    ],
+    "aggregation": "arithmetic mean within snapshot and matching finite signature columns"
+  },
+  "snapshots": {
+    "SNAPSHOT_A": {
+      "model_path": "artifacts/run04/01_binary_watch/snapshot_a_model.joblib",
+      "evaluated_events": [
+        {
+          "event_id": "EVT_GLB_2007_GFC",
+          "onset": "2007-08-01"
+        },
+        {
+          "event_id": "EVT_GLB_2010_EURO_DEBT",
+          "onset": "2010-05-01"
+        },
+        {
+          "event_id": "EVT_GLB_2023_BANK_STRESS",
+          "onset": "2023-03-01"
+        }
+      ]
+    },
+    "SNAPSHOT_B": {
+      "model_path": "artifacts/run04/01_binary_watch/snapshot_b_model.joblib",
+      "evaluated_events": [
+        {
+          "event_id": "EVT_GLB_2010_EURO_DEBT",
+          "onset": "2010-05-01"
+        },
+        {
+          "event_id": "EVT_GLB_2023_BANK_STRESS",
+          "onset": "2023-03-01"
+        }
+      ]
+    }
+  },
+  "binary_threshold": 0.675,
+  "horizon_months": 24,
+  "signature_rule": {
+    "design": "snapshot-specific locked interactions",
+    "preprocessing": "stored snapshot imputer and scaler only",
+    "contribution": "stored coefficient multiplied by standardized feature value",
+    "month_filter": "frozen risk_score >= 0.675",
+    "statistics": [
+      "median",
+      "q25",
+      "q75",
+      "iqr",
+      "last_minus_median"
+    ],
+    "zero_signal_status": "MATERIALIZATION_NOT_EVALUABLE_NO_SIGNAL_SIGNATURE"
+  },
+  "signature_inputs": [
+    "standardized_feature_value",
+    "model_coefficient",
+    "coefficient_by_value_contribution",
+    "raw_probability",
+    "risk_score",
+    "binary_signal"
+  ],
+  "cosine_policy": {
+    "metric": "cosine similarity",
+    "cross_snapshot_columns_allowed": false,
+    "column_policy": "intersection of finite signature columns within the same snapshot",
+    "tie_rule": "INSTITUTIONAL_BALANCE_LED only if exactly tied; no threshold tuning"
+  },
+  "guards": {
+    "historical_oof_signatures_used": false,
+    "holdout_labels_in_prototypes": false,
+    "future_labels_used": false,
+    "model_refit": false,
+    "threshold_tuning": false,
+    "forbidden_predictive_inputs": [
+      "event_id",
+      "event_name",
+      "target",
+      "label",
+      "onset",
+      "lead",
+      "future",
+      "severity_class",
+      "primary_transmission_channel",
+      "transmission",
+      "materialization_class"
+    ]
+  },
+  "execution": {
+    "authorized": false,
+    "authorization_token": "AKCEPTUJE RUN04 MATERIALIZATION PROTOTYPE COSINE SCORE-ONCE V1",
+    "output_directory": "run04_materialization_prototype_cosine_score_once_v1"
+  }
+}

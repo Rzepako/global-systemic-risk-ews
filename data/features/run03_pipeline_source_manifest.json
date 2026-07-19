@@ -1,0 +1,25 @@
+{
+  "manifest_version": "publication_source_manifest_v1",
+  "pipeline_scope": "frozen_global_run04",
+  "selected_binary_model": {
+    "model_id": "ablogit_market_banking_change_mean_top_pairs_k4_elasticnet_C0.1_r0.8",
+    "feature_universe": "market_banking_change_mean",
+    "interaction_policy": "fold-local top_pairs_k4",
+    "threshold": 0.675,
+    "signal_rate_cap": 0.4
+  },
+  "canonical_feature_source": {
+    "snapshot": "A",
+    "profile": "variable_directional_v1_A",
+    "path": "data/features/variable_directional_v1_A.pkl",
+    "rows": 732,
+    "columns": 108
+  },
+  "snapshot_b_availability_profile": {
+    "profile": "variable_directional_v1_B",
+    "path": "data/features/variable_directional_v1_B.pkl",
+    "rows": 732,
+    "columns": 120,
+    "use": "snapshot-aware auxiliary benchmarks"
+  }
+}

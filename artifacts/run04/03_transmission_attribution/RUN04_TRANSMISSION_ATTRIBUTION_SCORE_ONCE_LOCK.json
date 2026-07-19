@@ -1,0 +1,17 @@
+{
+  "status": "TRANSMISSION_ATTRIBUTION_SCORE_ONCE_COMPLETE",
+  "results": {
+    "SNAPSHOT_A": {
+      "monthly_sha256": "95e0b3b49be3817e457688684cc66caa1fd581bc091be139bb1ddd052fb21433",
+      "feature_contributions_sha256": "9bb26735dc4fdc4cca7740a530170b117ea6136fc2f1bb9c2c809eab21d7d2fb",
+      "rows": 245
+    },
+    "SNAPSHOT_B": {
+      "monthly_sha256": "6604bfaa2367a77a5b65224ae6f783168e1f970cad79dbb195b1e8f4c66cc9b9",
+      "feature_contributions_sha256": "59122f0d404027c5db7bd34106358c0b88351f3932cf421c76c67ac242941dfb",
+      "rows": 221
+    }
+  },
+  "protocol_sha256": "89a6039df45fb857f934688e5737e57dd4bd950181f70d1d4f59d969cb920d10",
+  "runner_sha256": "220f1f68174e376191f6845dd9acedfea469543df30d54c93bc5adc7ceafeb32"
+}

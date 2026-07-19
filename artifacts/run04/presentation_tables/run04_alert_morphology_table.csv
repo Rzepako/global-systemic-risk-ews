@@ -1,0 +1,3 @@
+﻿snapshot,eligible_watch_months,eligible_alert_months,true_watch_months,true_alert_months,false_watch_months,false_alert_months,false_watch_blocks,false_alert_blocks,event_coverage_watch,event_coverage_alert,notes
+SNAPSHOT_A,6,3,4,2,2,1,2,1,0.6666666666666666,0.6666666666666666,Eligible months only; alert is a fixed severity filter over binary watch.
+SNAPSHOT_B,11,4,5,3,6,1,5,1,1.0,1.0,Eligible months only; alert is a fixed severity filter over binary watch.

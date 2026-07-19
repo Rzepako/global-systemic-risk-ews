@@ -1,0 +1,132 @@
+{
+  "status": "READY_FOR_TRANSMISSION_ATTRIBUTION_SCORE_ONCE_AUTHORIZATION",
+  "created_at": "2026-07-02T18:36:18.539451+00:00",
+  "attribution_executed": false,
+  "models_trained": false,
+  "checks": [
+    {
+      "check": "input hash: binary_protocol_lock",
+      "pass": true,
+      "expected": "f1e95bc5a1f05e452c4c0895718a3a169653d73e335856c8e2aa024a533d8e52",
+      "observed": "f1e95bc5a1f05e452c4c0895718a3a169653d73e335856c8e2aa024a533d8e52"
+    },
+    {
+      "check": "input hash: binary_evaluation_lock",
+      "pass": true,
+      "expected": "7bb37802c82aea0a52af1b32df92981c0b2927ed0bb66e6ab2479ca0a7c78f79",
+      "observed": "7bb37802c82aea0a52af1b32df92981c0b2927ed0bb66e6ab2479ca0a7c78f79"
+    },
+    {
+      "check": "input hash: snapshot_a_monthly",
+      "pass": true,
+      "expected": "c1901ec3b1085b324eb35791c6479f942251ea882a7e9021ac5fc81779ab49f7",
+      "observed": "c1901ec3b1085b324eb35791c6479f942251ea882a7e9021ac5fc81779ab49f7"
+    },
+    {
+      "check": "input hash: snapshot_b_monthly",
+      "pass": true,
+      "expected": "c3f727d9b5400d6f06e68678f2d1512c7b9074f876370b9e6138e0f362420a2b",
+      "observed": "c3f727d9b5400d6f06e68678f2d1512c7b9074f876370b9e6138e0f362420a2b"
+    },
+    {
+      "check": "input hash: snapshot_a_model",
+      "pass": true,
+      "expected": "38874f36d768e8694318b3a1346284eea7f2aa0aabd3d9f6b218929f52faa17e",
+      "observed": "38874f36d768e8694318b3a1346284eea7f2aa0aabd3d9f6b218929f52faa17e"
+    },
+    {
+      "check": "input hash: snapshot_b_model",
+      "pass": true,
+      "expected": "fe3cc3b2634dcc2a0ff1b46d776375d186830c1b58955d1d442b3971af6bf44d",
+      "observed": "fe3cc3b2634dcc2a0ff1b46d776375d186830c1b58955d1d442b3971af6bf44d"
+    },
+    {
+      "check": "input hash: recovered_builder",
+      "pass": true,
+      "expected": "1a9473c4b6384c1082eeda891981cb5460e612290b7c20a63df494fa496833d9",
+      "observed": "1a9473c4b6384c1082eeda891981cb5460e612290b7c20a63df494fa496833d9"
+    },
+    {
+      "check": "input hash: frozen_architecture_lock",
+      "pass": true,
+      "expected": "84ce6ff80f4d66d18c99b5caf82085960d5eabe19755be1512afa06a1292c4b1",
+      "observed": "84ce6ff80f4d66d18c99b5caf82085960d5eabe19755be1512afa06a1292c4b1"
+    },
+    {
+      "check": "input hash: frozen_source_lock",
+      "pass": true,
+      "expected": "176ad06f9bdb9797edff0a80e80e69fbb04f6ca6438ae659e20b7168bf441f69",
+      "observed": "176ad06f9bdb9797edff0a80e80e69fbb04f6ca6438ae659e20b7168bf441f69"
+    },
+    {
+      "check": "input hash: feature_panel",
+      "pass": true,
+      "expected": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8",
+      "observed": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8"
+    },
+    {
+      "check": "exact recovered builder and method",
+      "pass": true
+    },
+    {
+      "check": "attribution-only policy",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_A locked design reconstructable",
+      "pass": true,
+      "rows": 245,
+      "features": 6
+    },
+    {
+      "check": "SNAPSHOT_B locked design reconstructable",
+      "pass": true,
+      "rows": 221,
+      "features": 6
+    },
+    {
+      "check": "classification categories and gap rule",
+      "pass": true
+    },
+    {
+      "check": "forbidden attribution inputs absent",
+      "pass": true,
+      "intersection": []
+    },
+    {
+      "check": "transmission cannot feed predictive model or materialization",
+      "pass": true
+    },
+    {
+      "check": "future attribution schema locked",
+      "pass": true
+    }
+  ],
+  "details": {
+    "SNAPSHOT_A": {
+      "rows": 245,
+      "engineered_features": [
+        "top4__int_top_v12_change_risk_mean_x_v05_change_risk_mean",
+        "top4__int_top_v12_change_risk_mean_x_v01_change_risk_mean",
+        "top4__int_top_v12_change_risk_mean_x_v04_change_risk_mean",
+        "top4__int_top_v05_change_risk_mean_x_v01_change_risk_mean",
+        "top4__int_top_v05_change_risk_mean_x_v04_change_risk_mean",
+        "top4__int_top_v01_change_risk_mean_x_v04_change_risk_mean"
+      ],
+      "coefficient_count": 6
+    },
+    "SNAPSHOT_B": {
+      "rows": 221,
+      "engineered_features": [
+        "top4__int_top_v12_change_risk_mean_x_v05_change_risk_mean",
+        "top4__int_top_v12_change_risk_mean_x_v04_change_risk_mean",
+        "top4__int_top_v12_change_risk_mean_x_v11_change_risk_mean",
+        "top4__int_top_v05_change_risk_mean_x_v04_change_risk_mean",
+        "top4__int_top_v05_change_risk_mean_x_v11_change_risk_mean",
+        "top4__int_top_v04_change_risk_mean_x_v11_change_risk_mean"
+      ],
+      "coefficient_count": 6
+    }
+  },
+  "future_command": "python run04_transmission_attribution_exact_adapter_v1.py --mode execute-score-once --authorization \"AKCEPTUJE RUN04 TRANSMISSION ATTRIBUTION SCORE-ONCE V1\""
+}

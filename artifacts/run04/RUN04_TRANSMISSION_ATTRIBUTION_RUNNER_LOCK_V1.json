@@ -1,0 +1,7 @@
+{
+  "status": "READY_FOR_TRANSMISSION_ATTRIBUTION_SCORE_ONCE_AUTHORIZATION",
+  "runner_sha256": "220f1f68174e376191f6845dd9acedfea469543df30d54c93bc5adc7ceafeb32",
+  "protocol_sha256": "89a6039df45fb857f934688e5737e57dd4bd950181f70d1d4f59d969cb920d10",
+  "dry_audit_sha256": "f3d35233d356245fa03579738e5a4b3addf88899e1e51e2ce2aa2c3265e6194d",
+  "execution_authorized": false
+}

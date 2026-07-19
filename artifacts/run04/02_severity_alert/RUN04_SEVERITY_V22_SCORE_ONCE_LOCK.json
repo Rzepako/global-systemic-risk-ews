@@ -1,0 +1,17 @@
+{
+  "status": "SEVERITY_SCORE_ONCE_COMPLETE",
+  "results": {
+    "SNAPSHOT_A": {
+      "monthly_sha256": "17bdb4af4b1686faf72e2f603f582ecb890d3ee1b1748211c4e18993273a9830",
+      "rows": 245,
+      "alerts": 8
+    },
+    "SNAPSHOT_B": {
+      "monthly_sha256": "ba8deb9c49c5bc1eab46236d23cbda43a734d23205ac7963b16b116fb27ddb3d",
+      "rows": 221,
+      "alerts": 13
+    }
+  },
+  "protocol_sha256": "30096fe28c2248617b469b07c331ff9d2c8417891eceb234b599ae5586933a76",
+  "runner_sha256": "d4b27a7111677930c9c49bc0ee49ba0068205acd6c54220e5c7b5d9b36dc9043"
+}

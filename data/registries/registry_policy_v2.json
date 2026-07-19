@@ -1,0 +1,183 @@
+{
+  "active_end_field": "acute_end",
+  "all39": [
+    "AUS",
+    "AUT",
+    "BEL",
+    "BRA",
+    "CAN",
+    "CHE",
+    "CHL",
+    "CHN",
+    "CZE",
+    "DEU",
+    "DNK",
+    "ESP",
+    "FIN",
+    "FRA",
+    "GBR",
+    "GRC",
+    "HUN",
+    "IDN",
+    "IND",
+    "IRL",
+    "ISL",
+    "ISR",
+    "ITA",
+    "JPN",
+    "KOR",
+    "LUX",
+    "MEX",
+    "NLD",
+    "NOR",
+    "NZL",
+    "POL",
+    "PRT",
+    "RUS",
+    "SVK",
+    "SVN",
+    "SWE",
+    "TUR",
+    "USA",
+    "ZAF"
+  ],
+  "crisis_waves": {
+    "EM_ASIA_RUSSIA_1997_1998": [
+      "EVT_GLB_1997_ASIAN",
+      "EVT_GLB_1998_RUSSIA_LTCM"
+    ],
+    "EUROPE_1990_1993": [
+      "EVT_GLB_1990_NORDIC_BANKING",
+      "EVT_GLB_1992_ERM"
+    ]
+  },
+  "diagnostic_intervals": {
+    "black_monday": [
+      "1987-10-01",
+      "1987-12-01"
+    ],
+    "ftx": [
+      "2022-11-01",
+      "2022-12-01"
+    ],
+    "taper_tantrum": [
+      "2013-05-01",
+      "2013-12-01"
+    ],
+    "terra": [
+      "2022-05-01",
+      "2022-05-01"
+    ]
+  },
+  "diagnostic_only_events": [
+    "EVT_GLB_1987_BLACK_MONDAY",
+    "EVT_GLB_2000_DOTCOM",
+    "EVT_GLB_2013_TAPER",
+    "EVT_GLB_2020_COVID",
+    "EVT_GLB_2022_TERRA",
+    "EVT_GLB_2022_FTX"
+  ],
+  "feature_policy": {
+    "breadth_denominator": "observed_non_missing_only",
+    "country_scope": "all39_fixed",
+    "country_scope_selection_by_outcome": false,
+    "coverage_metadata_predictor": false,
+    "minimum_month_coverage_rate": 0.75,
+    "minimum_observed_countries": 7
+  },
+  "forbidden": [
+    "legacy_registry_policy",
+    "legacy_label_files",
+    "covid_in_training_calibration_selection_or_metrics",
+    "terra_or_ftx_as_target_endpoint",
+    "active_crisis_as_later_event_positive",
+    "missing_country_as_calm_in_breadth",
+    "scope_transmission_or_materialization_predictive_layer",
+    "outcome_based_country_universe_selection"
+  ],
+  "hard_exclusions": {
+    "covid": [
+      "2020-03-01",
+      "2021-12-01"
+    ],
+    "dotcom": [
+      "2000-03-01",
+      "2002-10-01"
+    ]
+  },
+  "historical_resolution_field": "historical_resolution_end",
+  "horizon_months": 24,
+  "included_events": [
+    "EVT_GLB_1982_LATAM_DEBT",
+    "EVT_GLB_1990_NORDIC_BANKING",
+    "EVT_GLB_1992_ERM",
+    "EVT_GLB_1994_TEQUILA",
+    "EVT_GLB_1997_ASIAN",
+    "EVT_GLB_1998_RUSSIA_LTCM",
+    "EVT_GLB_2007_GFC",
+    "EVT_GLB_2010_EURO_DEBT",
+    "EVT_GLB_2023_BANK_STRESS"
+  ],
+  "independent_event_evaluation": {
+    "EVT_GLB_1992_ERM": "EPISODE_NOT_EVALUABLE_OVERLAP",
+    "EVT_GLB_1998_RUSSIA_LTCM": "EPISODE_NOT_EVALUABLE_OVERLAP"
+  },
+  "overlap_rule": "An active month of an earlier crisis is never an eligible positive for a later crisis. A later precrisis window may override only recovery after the earlier acute_end. Crisis waves deduplicate interpretation and independent hit counting, not registry records.",
+  "policy_id": "global_cross_border_crisis_h24_run02_prefit_v2_20260629",
+  "precedence": [
+    "hard_exclusion",
+    "active_crisis",
+    "included_event_precrisis_positive",
+    "recovery",
+    "calm"
+  ],
+  "recovery_months": 24,
+  "registry_hashes": {
+    "event_registry_v2.csv": "748985b25603e482b55ef708344a976544326a81c2215967e954ea3a40e169e0",
+    "feature_registry_v2.csv": "bbea61c58f4de9e407d4e022d685eedf3860cd96d69b75fc70ee72e6ee8e7859",
+    "lag_registry_v2.csv": "7c7ca8abbcd180a1ecf1ae69067e9fd25f473a0dedeaf9e61e29aaebc7fb943f",
+    "source_registry_v2.csv": "d97effd4f84b0b82125cbc9112a8a1f23270566682fcbf412b4997bb24b9c0b6"
+  },
+  "schema_version": "2.0.0",
+  "scope_labels": {
+    "EVT_GLB_1982_LATAM_DEBT": "cross_border",
+    "EVT_GLB_1990_NORDIC_BANKING": "cross_border",
+    "EVT_GLB_1992_ERM": "cross_border",
+    "EVT_GLB_1994_TEQUILA": "cross_border",
+    "EVT_GLB_1997_ASIAN": "cross_border",
+    "EVT_GLB_1998_RUSSIA_LTCM": "cross_border",
+    "EVT_GLB_2007_GFC": "global",
+    "EVT_GLB_2010_EURO_DEBT": "cross_border",
+    "EVT_GLB_2023_BANK_STRESS": "cross_border"
+  },
+  "snapshots": {
+    "A": {
+      "calibration_end": "2005-07-01",
+      "calibration_start": "2003-08-01",
+      "event_evaluation": [
+        "EVT_GLB_2007_GFC",
+        "EVT_GLB_2010_EURO_DEBT"
+      ],
+      "fit_end": "2003-07-01",
+      "later_qualified_calm_role": "false_alarm_burden_only",
+      "outer_end": "2020-02-01",
+      "outer_start": "2005-08-01"
+    },
+    "B": {
+      "calibration_end": "2020-02-01",
+      "calibration_start": "2017-03-01",
+      "event_evaluation": [
+        "EVT_GLB_2023_BANK_STRESS"
+      ],
+      "fit_end": "2017-02-01",
+      "outer_end": "2025-12-01",
+      "outer_start": "2020-03-01",
+      "right_censored": [
+        "2025-06-01",
+        "2025-12-01"
+      ]
+    }
+  },
+  "status": "FROZEN_PREFIT_NO_MODEL_FIT_AUTHORIZATION",
+  "target": "supervised_binary_calm_vs_crisis_signal"
+}

@@ -1,0 +1,7 @@
+{
+  "status": "READY_FOR_TRAINING_SIDE_SIGNATURE_PREP_AUTHORIZATION",
+  "runner_sha256": "47f128d212debc4f808f4d2c35095ee35aaefe21492cce455c9cc46941c4a13c",
+  "protocol_sha256": "843e9a2f7b1e2594440bdfd11c40d74e929e95d374fecf9795f0a1bf3cf3af7f",
+  "dry_audit_sha256": "2fb0151a521b4bf83df629eaa992f29c0e300956b187bc8bbe468142c7c321cf",
+  "execution_authorized": false
+}

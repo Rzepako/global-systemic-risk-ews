@@ -1,0 +1,13 @@
+﻿from_layer,to_layer,artifact_or_field,active,allowed,notes
+feature_target_contract,binary_watch,feature panel + permitted training labels,YES,YES,Labels remain outside predictive columns.
+binary_watch,severity_alert,Run04 monthly binary signal + feature panel,YES,YES,Severity recomputed chronologically.
+binary_watch,transmission_attribution,snapshot model coefficients/design + values,YES,YES,Post-hoc attribution only.
+severity_alert,transmission_attribution,alert_signal reporting join,NO,YES,Optional reporting path was null; severity_class never input.
+binary_watch,training_side_prototypes,snapshot models + historical feature rows,YES,YES,Contributions reconstructed independently in the same frozen model space.
+transmission_attribution,training_side_prototypes,primary_transmission_channel/transmission label,NO,NO,Forbidden label edge absent; attribution logic is deterministically reconstructed.
+training_side_prototypes,materialization,Run04 training-side prototype signatures,YES,YES,"Nordic, Tequila and Asia only."
+binary_watch,materialization,snapshot model space for holdout signatures,YES,YES,Same-snapshot cosine space.
+transmission_attribution,materialization,transmission labels / primary_transmission_channel,NO,NO,No direct label dependency.
+severity_alert,materialization,severity_class,NO,NO,Explicitly excluded.
+materialization,binary_watch|severity_alert|transmission_attribution,predictions or correctness,NO,NO,No reverse dependency.
+holdout_correctness,any_upstream_choice,expert correctness labels,NO,NO,Final materialization output contains predictions and cosine scores only; no correctness join.

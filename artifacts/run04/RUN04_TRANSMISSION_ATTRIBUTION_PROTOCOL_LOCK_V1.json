@@ -1,0 +1,140 @@
+{
+  "protocol_id": "RUN04_TRANSMISSION_ATTRIBUTION_PROTOCOL_LOCK_V1",
+  "status": "LOCKED_AWAITING_TRANSMISSION_ATTRIBUTION_AUTHORIZATION",
+  "created_at": "2026-07-02T00:00:00+02:00",
+  "scope": "Post-hoc attribution of unchanged Run04 binary score-once models; no supervised transmission endpoint.",
+  "inputs": {
+    "binary_protocol_lock": {
+      "path": "artifacts/run04/RUN04_GLOBAL_FROZEN_OOF_PROTOCOL_LOCK_V1.json",
+      "sha256": "f1e95bc5a1f05e452c4c0895718a3a169653d73e335856c8e2aa024a533d8e52"
+    },
+    "binary_evaluation_lock": {
+      "path": "artifacts/run04/01_binary_watch/RUN04_SCORE_ONCE_EVALUATION_LOCK.json",
+      "sha256": "7bb37802c82aea0a52af1b32df92981c0b2927ed0bb66e6ab2479ca0a7c78f79"
+    },
+    "snapshot_a_monthly": {
+      "path": "historical_source/snapshot_a_monthly_scores.csv",
+      "sha256": "c1901ec3b1085b324eb35791c6479f942251ea882a7e9021ac5fc81779ab49f7"
+    },
+    "snapshot_b_monthly": {
+      "path": "historical_source/snapshot_b_monthly_scores.csv",
+      "sha256": "c3f727d9b5400d6f06e68678f2d1512c7b9074f876370b9e6138e0f362420a2b"
+    },
+    "snapshot_a_model": {
+      "path": "artifacts/run04/01_binary_watch/snapshot_a_model.joblib",
+      "sha256": "38874f36d768e8694318b3a1346284eea7f2aa0aabd3d9f6b218929f52faa17e"
+    },
+    "snapshot_b_model": {
+      "path": "artifacts/run04/01_binary_watch/snapshot_b_model.joblib",
+      "sha256": "fe3cc3b2634dcc2a0ff1b46d776375d186830c1b58955d1d442b3971af6bf44d"
+    },
+    "recovered_builder": {
+      "path": "scripts/selection_transmission_attribution.py",
+      "sha256": "1a9473c4b6384c1082eeda891981cb5460e612290b7c20a63df494fa496833d9"
+    },
+    "frozen_architecture_lock": {
+      "path": "artifacts/architecture_selection/RUN03_OOF_WINNING_ARCHITECTURE_CONTRACT_LOCK.json",
+      "sha256": "84ce6ff80f4d66d18c99b5caf82085960d5eabe19755be1512afa06a1292c4b1"
+    },
+    "frozen_source_lock": {
+      "path": "data/features/run03_pipeline_source_manifest.json",
+      "sha256": "176ad06f9bdb9797edff0a80e80e69fbb04f6ca6438ae659e20b7168bf441f69"
+    },
+    "feature_panel": {
+      "path": "data/features/variable_directional_v1_A.pkl",
+      "sha256": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8"
+    }
+  },
+  "method": {
+    "recovered_builder": "scripts/selection_transmission_attribution.py",
+    "identity": "coefficient_x_standardized_value_refit",
+    "run04_adapter": "locked coefficient x locked standardized feature value",
+    "attribution_inputs": [
+      "locked_binary_model_coefficients",
+      "locked_binary_scaler",
+      "locked_binary_imputer",
+      "locked_binary_design",
+      "canonical_feature_panel_values",
+      "binary_score",
+      "binary_signal"
+    ]
+  },
+  "snapshots": {
+    "SNAPSHOT_A": {
+      "model_path": "artifacts/run04/01_binary_watch/snapshot_a_model.joblib",
+      "monthly_path": "historical_source/snapshot_a_monthly_scores.csv"
+    },
+    "SNAPSHOT_B": {
+      "model_path": "artifacts/run04/01_binary_watch/snapshot_b_model.joblib",
+      "monthly_path": "historical_source/snapshot_b_monthly_scores.csv"
+    }
+  },
+  "grouping": {
+    "v01_to_v06": "market",
+    "v07_to_v12": "banking",
+    "interaction_allocation": "equal absolute and signed allocation across represented groups",
+    "macroeconomic": "structurally absent from locked binary feature universe"
+  },
+  "classification": {
+    "categories": [
+      "market",
+      "banking",
+      "mixed",
+      "unresolved"
+    ],
+    "mixed_gap_lt": 0.15,
+    "unresolved_rule": "no finite known absolute contribution or negligible total absolute contribution",
+    "confidence": "known_share_of_total multiplied by top-minus-second absolute-contribution share gap"
+  },
+  "guards": {
+    "new_supervised_endpoint": false,
+    "model_selection": false,
+    "threshold_selection": false,
+    "target_labels_in_attribution": false,
+    "severity_class_as_input": false,
+    "materialization_as_input": false,
+    "primary_transmission_channel_as_input": false,
+    "transmission_labels_feed_materialization": false,
+    "transmission_labels_feed_predictive_model": false
+  },
+  "optional_reporting_join": {
+    "SNAPSHOT_A": null,
+    "SNAPSHOT_B": null,
+    "note": "alert_signal may be joined after an independently locked severity score-once run; it never affects attribution"
+  },
+  "future_output_schema": {
+    "monthly": [
+      "date",
+      "snapshot",
+      "binary_score",
+      "binary_signal",
+      "alert_signal",
+      "market_signed_contribution",
+      "banking_signed_contribution",
+      "market_abs_contribution",
+      "banking_abs_contribution",
+      "market_share_abs",
+      "banking_share_abs",
+      "total_abs_contribution",
+      "unknown_abs_contribution",
+      "primary_transmission_channel",
+      "attribution_confidence",
+      "unresolved_flag",
+      "decomposition_method"
+    ],
+    "feature_long": [
+      "date",
+      "snapshot",
+      "feature",
+      "standardized_feature_value",
+      "model_coefficient",
+      "coefficient_by_value_contribution",
+      "parsed_groups"
+    ]
+  },
+  "execution": {
+    "authorized": false,
+    "authorization_token": "AKCEPTUJE RUN04 TRANSMISSION ATTRIBUTION SCORE-ONCE V1",
+    "output_directory": "run04_global_transmission_attribution_score_once_v1"
+  }
+}

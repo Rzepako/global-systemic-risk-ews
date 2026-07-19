@@ -1,0 +1,6 @@
+﻿snapshot,event_id,event_name,first_alert,transmission_channel,materialization_predicted_class,cosine_market,cosine_institutional,interpretation
+SNAPSHOT_A,EVT_GLB_2007_GFC,Global Financial Crisis,2007-04-01,market,MARKET_LED,0.6075339544506588,0.5525140057847027,"Post-hoc predictive attribution, not causal proof; class confidence is limited by three prototypes."
+SNAPSHOT_A,EVT_GLB_2010_EURO_DEBT,Euro-area sovereign-bank crisis,,,,,,"Not evaluable event-level: Snapshot A generated no eligible watch for Euro Debt; technical signature is not interpreted."
+SNAPSHOT_A,EVT_GLB_2023_BANK_STRESS,March 2023 bank stress,2022-12-01,market,MARKET_LED,0.3790182497935139,0.3095102224885129,"Post-hoc predictive attribution, not causal proof; class confidence is limited by three prototypes."
+SNAPSHOT_B,EVT_GLB_2010_EURO_DEBT,Euro-area sovereign-bank crisis,2009-10-01,mixed,INSTITUTIONAL_BALANCE_LED,0.1565660689521547,0.811197476510678,"Post-hoc predictive attribution, not causal proof; class confidence is limited by three prototypes."
+SNAPSHOT_B,EVT_GLB_2023_BANK_STRESS,March 2023 bank stress,2022-12-01,mixed,INSTITUTIONAL_BALANCE_LED,0.2148663693558507,0.4722924968349962,"Post-hoc predictive attribution, not causal proof; class confidence is limited by three prototypes."

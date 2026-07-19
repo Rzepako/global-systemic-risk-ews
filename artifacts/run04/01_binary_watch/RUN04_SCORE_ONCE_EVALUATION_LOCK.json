@@ -1,0 +1,98 @@
+{
+  "status": "SCORE_ONCE_COMPLETE",
+  "completed_at": "2026-07-02T19:01:19",
+  "results": {
+    "SNAPSHOT_A": {
+      "metrics": {
+        "eligible_rows": 113,
+        "positive_rows": 48,
+        "signal_rate": 0.05309734513274336,
+        "precision": 0.6666666666666666,
+        "recall": 0.08333333333333333,
+        "f1": 0.14814814814814814,
+        "balanced_accuracy": 0.5262820512820513,
+        "mcc": 0.11587747867081023,
+        "pr_auc": 0.45437532610733705,
+        "roc_auc": 0.4584935897435898,
+        "event_recall": 0.6666666666666666,
+        "signal_rate_cap_pass": true
+      },
+      "design": {
+        "top_columns": [
+          "v12_change_risk_mean",
+          "v05_change_risk_mean",
+          "v01_change_risk_mean",
+          "v04_change_risk_mean"
+        ],
+        "raw_medians": {
+          "v01_change_risk_mean": -0.09285359166223812,
+          "v02_change_risk_mean": -0.034905095379402985,
+          "v03_change_risk_mean": -0.01338931637250172,
+          "v04_change_risk_mean": 0.024363676169465134,
+          "v05_change_risk_mean": 0.03388677989601838,
+          "v06_change_risk_mean": 0.015949388749144307,
+          "v07_change_risk_mean": -0.028090975980873005,
+          "v09_change_risk_mean": 0.01094708384703768,
+          "v11_change_risk_mean": -0.009018345785826588,
+          "v12_change_risk_mean": 0.012728215099862113
+        },
+        "engineered_columns": [
+          "top4__int_top_v12_change_risk_mean_x_v05_change_risk_mean",
+          "top4__int_top_v12_change_risk_mean_x_v01_change_risk_mean",
+          "top4__int_top_v12_change_risk_mean_x_v04_change_risk_mean",
+          "top4__int_top_v05_change_risk_mean_x_v01_change_risk_mean",
+          "top4__int_top_v05_change_risk_mean_x_v04_change_risk_mean",
+          "top4__int_top_v01_change_risk_mean_x_v04_change_risk_mean"
+        ]
+      },
+      "monthly_sha256": "c1901ec3b1085b324eb35791c6479f942251ea882a7e9021ac5fc81779ab49f7",
+      "event_sha256": "c5842baca56137eb53937f7643eb3af5dabaa5776d84c26a6bfcc3909443d61c"
+    },
+    "SNAPSHOT_B": {
+      "metrics": {
+        "eligible_rows": 88,
+        "positive_rows": 23,
+        "signal_rate": 0.125,
+        "precision": 0.45454545454545453,
+        "recall": 0.21739130434782608,
+        "f1": 0.29411764705882354,
+        "balanced_accuracy": 0.5625418060200669,
+        "mcc": 0.16618021061026217,
+        "pr_auc": 0.2888544846723628,
+        "roc_auc": 0.485953177257525,
+        "event_recall": 1.0,
+        "signal_rate_cap_pass": true
+      },
+      "design": {
+        "top_columns": [
+          "v12_change_risk_mean",
+          "v05_change_risk_mean",
+          "v04_change_risk_mean",
+          "v11_change_risk_mean"
+        ],
+        "raw_medians": {
+          "v01_change_risk_mean": -0.04280709896496431,
+          "v02_change_risk_mean": 0.0721563099848364,
+          "v03_change_risk_mean": -0.0061300163865583976,
+          "v04_change_risk_mean": 0.025932093740323434,
+          "v05_change_risk_mean": 0.02075433327102558,
+          "v06_change_risk_mean": 0.00699372142767633,
+          "v07_change_risk_mean": -0.0191609480613808,
+          "v09_change_risk_mean": 0.020803337824147953,
+          "v11_change_risk_mean": 0.009040756593536661,
+          "v12_change_risk_mean": 0.012896697734040154
+        },
+        "engineered_columns": [
+          "top4__int_top_v12_change_risk_mean_x_v05_change_risk_mean",
+          "top4__int_top_v12_change_risk_mean_x_v04_change_risk_mean",
+          "top4__int_top_v12_change_risk_mean_x_v11_change_risk_mean",
+          "top4__int_top_v05_change_risk_mean_x_v04_change_risk_mean",
+          "top4__int_top_v05_change_risk_mean_x_v11_change_risk_mean",
+          "top4__int_top_v04_change_risk_mean_x_v11_change_risk_mean"
+        ]
+      },
+      "monthly_sha256": "c3f727d9b5400d6f06e68678f2d1512c7b9074f876370b9e6138e0f362420a2b",
+      "event_sha256": "f1982f18fbf6ca9c5c7bdd2344a4e004e8ff471c301c5eb75c9e90cc370b6323"
+    }
+  }
+}

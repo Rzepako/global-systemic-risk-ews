@@ -1,0 +1,376 @@
+{
+  "status": "READY_FOR_HUMAN_RUN_AUTHORIZATION",
+  "created_at": "2026-07-02T18:49:30",
+  "runner_path": "run04_global_frozen_oof_exact_runner_v1.py",
+  "runner_sha256": "498fe35e15d1e1d72c333f33bd9eb65303aa471137df2045b06c60443e61d34d",
+  "protocol_sha256": "f1e95bc5a1f05e452c4c0895718a3a169653d73e335856c8e2aa024a533d8e52",
+  "dry_report_sha256": "19d155f333efa81175043832713bc69dbf3cff821faef175c8d5605e9853111d",
+  "checks_passed": 12,
+  "checks_total": 12,
+  "training_executed": false,
+  "holdout_scored": false,
+  "score_once_authorization_required": "AKCEPTUJE RUN04 GLOBAL FROZEN OOF SCORE-ONCE V1",
+  "details": {
+    "manifest": [
+      {
+        "path": "approved_reconstruction_artifacts\\target_contract\\registry_policy_v2.json",
+        "exists": true,
+        "expected_sha256": "2eb538a2f046c218fd27fb16405feec03a1f15817f8ee517051e6e51dd944271",
+        "observed_sha256": "2eb538a2f046c218fd27fb16405feec03a1f15817f8ee517051e6e51dd944271",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\target_contract\\policy_core_v2.py",
+        "exists": true,
+        "expected_sha256": "571cc4b2c10ad99ad47aeaca83170d4420df2b9d10dd39dd346a926e79abc665",
+        "observed_sha256": "571cc4b2c10ad99ad47aeaca83170d4420df2b9d10dd39dd346a926e79abc665",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\target_contract\\registries_event_registry_v2.csv",
+        "exists": true,
+        "expected_sha256": "748985b25603e482b55ef708344a976544326a81c2215967e954ea3a40e169e0",
+        "observed_sha256": "748985b25603e482b55ef708344a976544326a81c2215967e954ea3a40e169e0",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\target_contract\\preflight_policy_full_calendar_labels_v2.csv",
+        "exists": true,
+        "expected_sha256": "588e9bd66e8be3ec9c1b48252b9d16b8bd7a963f608ad1557090648dadb3fa6d",
+        "observed_sha256": "588e9bd66e8be3ec9c1b48252b9d16b8bd7a963f608ad1557090648dadb3fa6d",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\target_contract\\preflight_policy_outer_calendar_labels_v2.csv",
+        "exists": true,
+        "expected_sha256": "9507712690e4a9fe13878fe5d1698ea4acbad240da9d7fc57ae8d1e1be227634",
+        "observed_sha256": "9507712690e4a9fe13878fe5d1698ea4acbad240da9d7fc57ae8d1e1be227634",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\target_contract\\run_policy_preflight_v2.py",
+        "exists": true,
+        "expected_sha256": "312630249caef6fde1656e4585a06c91beb9742174af7ef2c224ad914aa3dfa0",
+        "observed_sha256": "312630249caef6fde1656e4585a06c91beb9742174af7ef2c224ad914aa3dfa0",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\binary_decision_audit\\run03_binary_layer_decision_audit.py",
+        "exists": true,
+        "expected_sha256": "8b03190bb7b8638fc622a42142aee60e1410497542b1212d9e76a79f6fd78293",
+        "observed_sha256": "8b03190bb7b8638fc622a42142aee60e1410497542b1212d9e76a79f6fd78293",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\binary_decision_audit\\RUN03_BINARY_LAYER_DECISION_AUDIT_REPORT.md",
+        "exists": true,
+        "expected_sha256": "855020443941398d634264deb100751d986454621359d08a84f6d09eb52f8aa7",
+        "observed_sha256": "855020443941398d634264deb100751d986454621359d08a84f6d09eb52f8aa7",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\binary_decision_audit\\RUN03_BINARY_LAYER_DECISION_AUDIT_LOCK.json",
+        "exists": true,
+        "expected_sha256": "12ba709165f8e3769a2648ef42659a7b6823f5e15624957ea79e4ea6552ca111",
+        "observed_sha256": "12ba709165f8e3769a2648ef42659a7b6823f5e15624957ea79e4ea6552ca111",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\binary_decision_audit\\binary_layer_event_registry_used.csv",
+        "exists": true,
+        "expected_sha256": "55b51b3cda2bcf70390a84d7d074b0fbbffd9a358a1ba74857a15ef6362251a2",
+        "observed_sha256": "55b51b3cda2bcf70390a84d7d074b0fbbffd9a358a1ba74857a15ef6362251a2",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\binary_decision_audit\\binary_layer_policy_summary.csv",
+        "exists": true,
+        "expected_sha256": "382859b013ece18ed856016eee6cb0ac007d5ddebcbe96ce1f2995306186c77e",
+        "observed_sha256": "382859b013ece18ed856016eee6cb0ac007d5ddebcbe96ce1f2995306186c77e",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\binary_decision_audit\\binary_layer_selected_policies.csv",
+        "exists": true,
+        "expected_sha256": "eaf553936ebfa27ea5f920148d93b36a604cecea5adc3874e7d8d9923ef48db2",
+        "observed_sha256": "eaf553936ebfa27ea5f920148d93b36a604cecea5adc3874e7d8d9923ef48db2",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\binary_decision_audit\\binary_layer_event_matrix.csv",
+        "exists": true,
+        "expected_sha256": "3cfd2c09c42a538e9179d2b9113acb311a76fa2e648facf05204bb07b98e201e",
+        "observed_sha256": "3cfd2c09c42a538e9179d2b9113acb311a76fa2e648facf05204bb07b98e201e",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\binary_decision_audit\\binary_layer_selected_event_rows_raw.csv",
+        "exists": true,
+        "expected_sha256": "7d38cf90b185456d82bdba364c7530188bd90bd6a86742ce1e20417a0b5e87ef",
+        "observed_sha256": "7d38cf90b185456d82bdba364c7530188bd90bd6a86742ce1e20417a0b5e87ef",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\binary_decision_audit\\binary_layer_confusion_burden.csv",
+        "exists": true,
+        "expected_sha256": "ef8bd014cfe2050d48e5b19898907b36a28cb6a6feb0e1ec7c239ca8f4bf50a5",
+        "observed_sha256": "ef8bd014cfe2050d48e5b19898907b36a28cb6a6feb0e1ec7c239ca8f4bf50a5",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\binary_decision_audit\\binary_layer_score_context.csv",
+        "exists": true,
+        "expected_sha256": "1bdac383e79bcb7ba1244cd49f65bc7c1407d5e34b584d6919ba46aad9f1078d",
+        "observed_sha256": "1bdac383e79bcb7ba1244cd49f65bc7c1407d5e34b584d6919ba46aad9f1078d",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\feature_contract\\feature_core_v2.py",
+        "exists": true,
+        "expected_sha256": "2cf0b0e869cfd68fe67513ac08d69ae4a1274cf05ed42165445d316510ea841b",
+        "observed_sha256": "2cf0b0e869cfd68fe67513ac08d69ae4a1274cf05ed42165445d316510ea841b",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\feature_contract\\FEATURE_BUILD_MANIFEST.json",
+        "exists": true,
+        "expected_sha256": "5997046370c08a612adee3ea8b87bfa47c455f204503257162e49449c42cea56",
+        "observed_sha256": "5997046370c08a612adee3ea8b87bfa47c455f204503257162e49449c42cea56",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\feature_contract\\FEATURE_TEST_RESULTS.json",
+        "exists": true,
+        "expected_sha256": "962eddca68110b6765eb8d341fe502de8a0254a26ce3e725268a57801636152e",
+        "observed_sha256": "962eddca68110b6765eb8d341fe502de8a0254a26ce3e725268a57801636152e",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\feature_contract\\feature_build\\variable_directional_v1_A.pkl",
+        "exists": true,
+        "expected_sha256": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8",
+        "observed_sha256": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\feature_contract\\feature_build\\variable_directional_v1_B.pkl",
+        "exists": true,
+        "expected_sha256": "0958a8fc68613bf46afdc3f4ecb39d89da1fe1cccf708ee4587bc7e3c75eb2bb",
+        "observed_sha256": "0958a8fc68613bf46afdc3f4ecb39d89da1fe1cccf708ee4587bc7e3c75eb2bb",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\feature_contract\\feature_build\\variable_directional_v1_all.pkl",
+        "exists": true,
+        "expected_sha256": "16bd7222cfb07249eca86d9b269864d74aaf9d9dc967d44d42cbdd26550b8a40",
+        "observed_sha256": "16bd7222cfb07249eca86d9b269864d74aaf9d9dc967d44d42cbdd26550b8a40",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\execution_contract\\run03_foldsafe_models.py",
+        "exists": true,
+        "expected_sha256": "312b6e26fc39501875122ddcaa4bb888880d1270d2042fb9a8bf4dc58e44cc02",
+        "observed_sha256": "312b6e26fc39501875122ddcaa4bb888880d1270d2042fb9a8bf4dc58e44cc02",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\execution_contract\\run03_foldsafe_indices.py",
+        "exists": true,
+        "expected_sha256": "cfe5faf648dd6508139af47839c8044a1ac2deb4e0479fefa113af7661567946",
+        "observed_sha256": "cfe5faf648dd6508139af47839c8044a1ac2deb4e0479fefa113af7661567946",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\execution_contract\\run03_foldsafe_models\\RUN03_FOLDSAFE_MODELS_REPORT.md",
+        "exists": true,
+        "expected_sha256": "267996cb4872e788d5a70f93bc19dd99351c47ee17f3b58c92951ee441bd8b3c",
+        "observed_sha256": "267996cb4872e788d5a70f93bc19dd99351c47ee17f3b58c92951ee441bd8b3c",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\execution_contract\\run03_foldsafe_models\\RUN03_FOLDSAFE_MODELS_LOCK.json",
+        "exists": true,
+        "expected_sha256": "4eeb80618ceb68d539c64ea256c02b4896833940aa1b795e0a35ba8c73f6d066",
+        "observed_sha256": "4eeb80618ceb68d539c64ea256c02b4896833940aa1b795e0a35ba8c73f6d066",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\execution_contract\\run03_foldsafe_models\\leaderboard.csv",
+        "exists": true,
+        "expected_sha256": "c17f35874c041cba54702d4f28b391936ce015be9ce0de261c0c2cb8001671fb",
+        "observed_sha256": "c17f35874c041cba54702d4f28b391936ce015be9ce0de261c0c2cb8001671fb",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\execution_contract\\run03_foldsafe_models\\fold_feature_model_audit.csv",
+        "exists": true,
+        "expected_sha256": "17532fa152fab7d447d6b5033e96a54fd893e06691c92a2a0343d61f28f12ce4",
+        "observed_sha256": "17532fa152fab7d447d6b5033e96a54fd893e06691c92a2a0343d61f28f12ce4",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\execution_contract\\run03_foldsafe_models\\best_oof_scores_A.csv",
+        "exists": true,
+        "expected_sha256": "9b297637a28dba5a0eeccb6d626a6001d86aace398474afc78a4df6422c81546",
+        "observed_sha256": "9b297637a28dba5a0eeccb6d626a6001d86aace398474afc78a4df6422c81546",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\execution_contract\\run03_foldsafe_models\\best_oof_scores_B.csv",
+        "exists": true,
+        "expected_sha256": "73412fd732b9f5b5d7d7241bfcccb124dffae08d0eed5cf87fd8a8e8e543663c",
+        "observed_sha256": "73412fd732b9f5b5d7d7241bfcccb124dffae08d0eed5cf87fd8a8e8e543663c",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\execution_contract\\run03_foldsafe_models\\errors.csv",
+        "exists": true,
+        "expected_sha256": "1248435cd5e536b411fb6f07017cda748e8be3a4f55c8abc7235867c65a7c4a7",
+        "observed_sha256": "1248435cd5e536b411fb6f07017cda748e8be3a4f55c8abc7235867c65a7c4a7",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\execution_contract\\run03_foldsafe_indices\\RUN03_FOLDSAFE_INDICES_REPORT.md",
+        "exists": true,
+        "expected_sha256": "93718192962b34bc3207d085b7ed52e0bb1181b44fc10cb7f5dd811b98425bf3",
+        "observed_sha256": "93718192962b34bc3207d085b7ed52e0bb1181b44fc10cb7f5dd811b98425bf3",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\execution_contract\\run03_foldsafe_indices\\RUN03_FOLDSAFE_INDICES_LOCK.json",
+        "exists": true,
+        "expected_sha256": "2f4ab44939db8cf3b59f4dabd5c4219df3933622f2b96b3c51f0f35c4fd51dab",
+        "observed_sha256": "2f4ab44939db8cf3b59f4dabd5c4219df3933622f2b96b3c51f0f35c4fd51dab",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\execution_contract\\run03_diagnostics\\fold_feature_availability_audit.csv",
+        "exists": true,
+        "expected_sha256": "16c82bc436923886f202bbbf0e57d8ee74a5d80ffe1433dab9e356a4dec8efd3",
+        "observed_sha256": "16c82bc436923886f202bbbf0e57d8ee74a5d80ffe1433dab9e356a4dec8efd3",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\selected_model_contract\\run03_binary_architecture_selection.py",
+        "exists": true,
+        "expected_sha256": "7f38cd5926705222d569553577487afd8407d2d96f8565d9748e70c135eec906",
+        "observed_sha256": "7f38cd5926705222d569553577487afd8407d2d96f8565d9748e70c135eec906",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\selected_model_contract\\RUN03_BINARY_ARCHITECTURE_SELECTION_LOCK.json",
+        "exists": true,
+        "expected_sha256": "8f91f8d2cd2bd09b7108b1b7cc71766ecbf3f590e847db4359b8b207e944b478",
+        "observed_sha256": "8f91f8d2cd2bd09b7108b1b7cc71766ecbf3f590e847db4359b8b207e944b478",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\selected_model_contract\\RUN03_BINARY_ARCHITECTURE_SELECTION_REPORT.md",
+        "exists": true,
+        "expected_sha256": "6b0cd018ad55580a44de72c078b581db10e9a9d5d045c72116595ea4f98685fd",
+        "observed_sha256": "6b0cd018ad55580a44de72c078b581db10e9a9d5d045c72116595ea4f98685fd",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\selected_model_contract\\architecture_selection_primary_leaderboard.csv",
+        "exists": true,
+        "expected_sha256": "57be0c9c6015a06d9adf7b650ece2faf4f79aacef8b54b8aeca50a9ae87e55e6",
+        "observed_sha256": "57be0c9c6015a06d9adf7b650ece2faf4f79aacef8b54b8aeca50a9ae87e55e6",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\selected_model_contract\\architecture_selection_score_ranking.csv",
+        "exists": true,
+        "expected_sha256": "1e72a53eca6ef4310ada0113877647fb3cf0e7d7b26b2c9e09cc3a045685aa8c",
+        "observed_sha256": "1e72a53eca6ef4310ada0113877647fb3cf0e7d7b26b2c9e09cc3a045685aa8c",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\selected_model_contract\\architecture_selection_event_details.csv",
+        "exists": true,
+        "expected_sha256": "72480d7792b072f55cdc07d12604605fbca92d3a2b75a9e44d79e8ce370c8b20",
+        "observed_sha256": "72480d7792b072f55cdc07d12604605fbca92d3a2b75a9e44d79e8ce370c8b20",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\selected_model_contract\\architecture_selection_cross_snapshot_stability.csv",
+        "exists": true,
+        "expected_sha256": "8af00b421c885d88d466ab0fe8d91f464ca3140aceb145aba2bfa76c461b825c",
+        "observed_sha256": "8af00b421c885d88d466ab0fe8d91f464ca3140aceb145aba2bfa76c461b825c",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\selected_model_contract\\oof_top01_6d70362b75859e50.csv",
+        "exists": true,
+        "expected_sha256": "7feafa97236c4abe688067b2e5fea391a67d6066f22231be9fcf5260a7e3b408",
+        "observed_sha256": "7feafa97236c4abe688067b2e5fea391a67d6066f22231be9fcf5260a7e3b408",
+        "pass": true
+      },
+      {
+        "path": "approved_reconstruction_artifacts\\selected_model_contract\\oof_top02_53ffb468c62263ef.csv",
+        "exists": true,
+        "expected_sha256": "01c8cce786bf2ffabc447e46a92be950a7ee751d79ce1687098bc2ca1d731741",
+        "observed_sha256": "01c8cce786bf2ffabc447e46a92be950a7ee751d79ce1687098bc2ca1d731741",
+        "pass": true
+      }
+    ],
+    "designs": {
+      "SNAPSHOT_A": {
+        "top4": [
+          "v12_change_risk_mean",
+          "v05_change_risk_mean",
+          "v01_change_risk_mean",
+          "v04_change_risk_mean"
+        ],
+        "train_shape": [
+          115,
+          6
+        ],
+        "score_shape": [
+          245,
+          6
+        ],
+        "class_counts": {
+          "1": 76,
+          "0": 39
+        }
+      },
+      "SNAPSHOT_B": {
+        "top4": [
+          "v12_change_risk_mean",
+          "v05_change_risk_mean",
+          "v04_change_risk_mean",
+          "v11_change_risk_mean"
+        ],
+        "train_shape": [
+          163,
+          6
+        ],
+        "score_shape": [
+          221,
+          6
+        ],
+        "class_counts": {
+          "1": 100,
+          "0": 63
+        }
+      }
+    },
+    "oof": {
+      "oof_top01_6d70362b75859e50.csv": {
+        "rows": 192,
+        "score_names": [
+          "ablogit_market_banking_change_mean_top_pairs_k4_elasticnet_C0.1_r0.8"
+        ],
+        "sha256": "7feafa97236c4abe688067b2e5fea391a67d6066f22231be9fcf5260a7e3b408"
+      },
+      "oof_top02_53ffb468c62263ef.csv": {
+        "rows": 192,
+        "score_names": [
+          "ablogit_market_banking_change_mean_top_pairs_k4_elasticnet_C0.1_r0.8"
+        ],
+        "sha256": "01c8cce786bf2ffabc447e46a92be950a7ee751d79ce1687098bc2ca1d731741"
+      }
+    }
+  }
+}

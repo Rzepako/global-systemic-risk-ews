@@ -1,0 +1,3 @@
+candidate,snapshot,eligible_months,positive_months,signal_months,signal_rate,precision,recall,f1,balanced_accuracy,mcc,pr_auc,roc_auc,event_coverage,events_hit,events_total,median_lead,signal_blocks,false_alert_months,false_alert_blocks,median_signal_block_length,max_signal_block_length,feature_count
+klr_snapshot_available_layered_binary,SNAPSHOT_A,113,48,22,0.19469026548672566,0.9545454545454546,0.4375,0.6,0.7110576923076923,0.5269585329736648,0.8307543981635894,0.798397435897436,1.0,3,3,10.0,5,1,1,1.0,14,108
+klr_snapshot_available_layered_binary,SNAPSHOT_B,88,23,23,0.26136363636363635,0.9565217391304348,0.9565217391304348,0.9565217391304348,0.9705685618729097,0.9411371237458194,0.9869582528372698,0.9953177257525083,1.0,2,2,11.5,4,1,1,4.0,14,120

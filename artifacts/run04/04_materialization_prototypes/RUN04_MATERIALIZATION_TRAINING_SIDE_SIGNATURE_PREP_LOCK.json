@@ -1,0 +1,11 @@
+{
+  "status": "TRAINING_SIDE_SIGNATURE_PREP_COMPLETE_NO_HOLDOUT_PREDICTIONS",
+  "protocol_sha256": "843e9a2f7b1e2594440bdfd11c40d74e929e95d374fecf9795f0a1bf3cf3af7f",
+  "runner_sha256": "47f128d212debc4f808f4d2c35095ee35aaefe21492cce455c9cc46941c4a13c",
+  "signatures_sha256": "e7046e760f9fb1fbfbd294f7105a6a4454d1f671c70dc449eb855132a6681550",
+  "contributions_sha256": "27424cd80fc17941377e3a9b3667ddda630dd5a3c7bf5d55d61c09b8960540a9",
+  "windows_sha256": "8d79fde5eb3603574e847603f71de7c3ad126e23b63caf2cbbcf69cd88fd5554",
+  "report_sha256": "fcd39ad5bdee9dbb2544e452431aef2ab75948b10cca0f6454f9969c6f1814cd",
+  "prototype_rows": 6,
+  "holdout_predictions_created": false
+}

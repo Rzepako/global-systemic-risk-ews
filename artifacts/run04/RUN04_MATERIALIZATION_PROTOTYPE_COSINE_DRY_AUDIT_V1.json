@@ -1,0 +1,212 @@
+{
+  "status": "READY_FOR_MATERIALIZATION_PROTOTYPE_COSINE_SCORE_ONCE_AUTHORIZATION",
+  "created_at": "2026-07-02T20:13:02.569758+00:00",
+  "predictions_executed": false,
+  "checks": [
+    {
+      "check": "input hash: training_side_prep_lock",
+      "pass": true,
+      "expected": "fc6445e491a66e77fd9e2579f0beb0b4e052a388eb2b9df976141a82bc02c181",
+      "observed": "fc6445e491a66e77fd9e2579f0beb0b4e052a388eb2b9df976141a82bc02c181"
+    },
+    {
+      "check": "input hash: prototype_signatures",
+      "pass": true,
+      "expected": "e7046e760f9fb1fbfbd294f7105a6a4454d1f671c70dc449eb855132a6681550",
+      "observed": "e7046e760f9fb1fbfbd294f7105a6a4454d1f671c70dc449eb855132a6681550"
+    },
+    {
+      "check": "input hash: prototype_contributions",
+      "pass": true,
+      "expected": "27424cd80fc17941377e3a9b3667ddda630dd5a3c7bf5d55d61c09b8960540a9",
+      "observed": "27424cd80fc17941377e3a9b3667ddda630dd5a3c7bf5d55d61c09b8960540a9"
+    },
+    {
+      "check": "input hash: prototype_windows",
+      "pass": true,
+      "expected": "8d79fde5eb3603574e847603f71de7c3ad126e23b63caf2cbbcf69cd88fd5554",
+      "observed": "8d79fde5eb3603574e847603f71de7c3ad126e23b63caf2cbbcf69cd88fd5554"
+    },
+    {
+      "check": "input hash: snapshot_a_model",
+      "pass": true,
+      "expected": "38874f36d768e8694318b3a1346284eea7f2aa0aabd3d9f6b218929f52faa17e",
+      "observed": "38874f36d768e8694318b3a1346284eea7f2aa0aabd3d9f6b218929f52faa17e"
+    },
+    {
+      "check": "input hash: snapshot_b_model",
+      "pass": true,
+      "expected": "fe3cc3b2634dcc2a0ff1b46d776375d186830c1b58955d1d442b3971af6bf44d",
+      "observed": "fe3cc3b2634dcc2a0ff1b46d776375d186830c1b58955d1d442b3971af6bf44d"
+    },
+    {
+      "check": "input hash: binary_score_once_lock",
+      "pass": true,
+      "expected": "7bb37802c82aea0a52af1b32df92981c0b2927ed0bb66e6ab2479ca0a7c78f79",
+      "observed": "7bb37802c82aea0a52af1b32df92981c0b2927ed0bb66e6ab2479ca0a7c78f79"
+    },
+    {
+      "check": "input hash: severity_score_once_lock",
+      "pass": true,
+      "expected": "1bd223e95605cce17059a68c66d36a4e3be221aa8b437ec587d71181ef17fbe7",
+      "observed": "1bd223e95605cce17059a68c66d36a4e3be221aa8b437ec587d71181ef17fbe7"
+    },
+    {
+      "check": "input hash: transmission_score_once_lock",
+      "pass": true,
+      "expected": "ecb13ad30554e10407a204ce2ece1b1af4d0d4f7f1466b88472ce402bedd9c1b",
+      "observed": "ecb13ad30554e10407a204ce2ece1b1af4d0d4f7f1466b88472ce402bedd9c1b"
+    },
+    {
+      "check": "input hash: recovered_materialization_builder",
+      "pass": true,
+      "expected": "130d6c93e4b991eadf4b6bde9e88ec886ec41515f12f2151f2d775f5766a46c7",
+      "observed": "130d6c93e4b991eadf4b6bde9e88ec886ec41515f12f2151f2d775f5766a46c7"
+    },
+    {
+      "check": "input hash: feature_panel",
+      "pass": true,
+      "expected": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8",
+      "observed": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8"
+    },
+    {
+      "check": "accepted identity and classes",
+      "pass": true
+    },
+    {
+      "check": "SNAPSHOT_A both prototype classes present",
+      "pass": true,
+      "counts": {
+        "INSTITUTIONAL_BALANCE_LED": 1,
+        "MARKET_LED": 2
+      }
+    },
+    {
+      "check": "SNAPSHOT_B both prototype classes present",
+      "pass": true,
+      "counts": {
+        "INSTITUTIONAL_BALANCE_LED": 1,
+        "MARKET_LED": 2
+      }
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_2007_GFC signature constructible or explicit no-signal",
+      "pass": true,
+      "signal_months": 3,
+      "status": "CONSTRUCTIBLE"
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_2007_GFC matching snapshot cosine space",
+      "pass": true,
+      "signature_columns": 60
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_2010_EURO_DEBT signature constructible or explicit no-signal",
+      "pass": true,
+      "signal_months": 5,
+      "status": "CONSTRUCTIBLE"
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_2010_EURO_DEBT matching snapshot cosine space",
+      "pass": true,
+      "signature_columns": 60
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_2023_BANK_STRESS signature constructible or explicit no-signal",
+      "pass": true,
+      "signal_months": 2,
+      "status": "CONSTRUCTIBLE"
+    },
+    {
+      "check": "SNAPSHOT_A/EVT_GLB_2023_BANK_STRESS matching snapshot cosine space",
+      "pass": true,
+      "signature_columns": 60
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_2010_EURO_DEBT signature constructible or explicit no-signal",
+      "pass": true,
+      "signal_months": 9,
+      "status": "CONSTRUCTIBLE"
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_2010_EURO_DEBT matching snapshot cosine space",
+      "pass": true,
+      "signature_columns": 60
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_2023_BANK_STRESS signature constructible or explicit no-signal",
+      "pass": true,
+      "signal_months": 3,
+      "status": "CONSTRUCTIBLE"
+    },
+    {
+      "check": "SNAPSHOT_B/EVT_GLB_2023_BANK_STRESS matching snapshot cosine space",
+      "pass": true,
+      "signature_columns": 60
+    },
+    {
+      "check": "holdout labels excluded from prototypes",
+      "pass": true
+    },
+    {
+      "check": "historical OOF signatures excluded",
+      "pass": true
+    },
+    {
+      "check": "forbidden predictive inputs absent",
+      "pass": true
+    },
+    {
+      "check": "snapshot-specific cosine only",
+      "pass": true
+    }
+  ],
+  "holdout_signature_accounting": [
+    {
+      "snapshot": "SNAPSHOT_A",
+      "event_id": "EVT_GLB_2007_GFC",
+      "h24_months": 24,
+      "signal_months": 3,
+      "design_features": 6,
+      "finite_standardized": 144,
+      "finite_contributions": 144
+    },
+    {
+      "snapshot": "SNAPSHOT_A",
+      "event_id": "EVT_GLB_2010_EURO_DEBT",
+      "h24_months": 24,
+      "signal_months": 5,
+      "design_features": 6,
+      "finite_standardized": 144,
+      "finite_contributions": 144
+    },
+    {
+      "snapshot": "SNAPSHOT_A",
+      "event_id": "EVT_GLB_2023_BANK_STRESS",
+      "h24_months": 24,
+      "signal_months": 2,
+      "design_features": 6,
+      "finite_standardized": 144,
+      "finite_contributions": 144
+    },
+    {
+      "snapshot": "SNAPSHOT_B",
+      "event_id": "EVT_GLB_2010_EURO_DEBT",
+      "h24_months": 24,
+      "signal_months": 9,
+      "design_features": 6,
+      "finite_standardized": 144,
+      "finite_contributions": 144
+    },
+    {
+      "snapshot": "SNAPSHOT_B",
+      "event_id": "EVT_GLB_2023_BANK_STRESS",
+      "h24_months": 24,
+      "signal_months": 3,
+      "design_features": 6,
+      "finite_standardized": 144,
+      "finite_contributions": 144
+    }
+  ],
+  "future_command": "python run04_materialization_prototype_cosine_runner_v1.py --mode execute-score-once --authorization \"AKCEPTUJE RUN04 MATERIALIZATION PROTOTYPE COSINE SCORE-ONCE V1\""
+}

@@ -1,0 +1,4 @@
+event_id,onset,evaluable_months,hit,first_signal,lead_months
+EVT_GLB_2007_GFC,2007-08-01,24,1,2006-07-01,13.0
+EVT_GLB_2010_EURO_DEBT,2010-05-01,10,0,,
+EVT_GLB_2023_BANK_STRESS,2023-03-01,14,1,2022-12-01,3.0

@@ -1,0 +1,150 @@
+{
+  "protocol_id": "RUN04_SEVERITY_V22_PROTOCOL_LOCK_V1",
+  "status": "LOCKED_AWAITING_SEVERITY_SCORE_ONCE_AUTHORIZATION",
+  "created_at": "2026-07-02T00:00:00+02:00",
+  "scope": "Exact chronological reconstruction of frozen Run03 severity v22 over unchanged completed Run04 binary score-once outputs.",
+  "binary_immutability": {
+    "rescore": false,
+    "refit": false,
+    "threshold_change": false,
+    "target_change": false
+  },
+  "inputs": {
+    "recovered_builder": {
+      "path": "scripts/selection_severity_architecture.py",
+      "sha256": "b6b819dd0d4a7dd3fb4f407bc9a54fae4dc5e8fbba8ce0fe089de8924613bfcf"
+    },
+    "accepted_severity_lock": {
+      "path": "historical_source/RUN03_GLOBAL_SEVERITY_LAYER_V22_LOCK.json",
+      "sha256": "b894c2b84848d6b8279c15c69aab961b3e3e19971a13c495a3b0d9b734a0a059"
+    },
+    "binary_protocol": {
+      "path": "artifacts/run04/RUN04_GLOBAL_FROZEN_OOF_PROTOCOL_LOCK_V1.json",
+      "sha256": "f1e95bc5a1f05e452c4c0895718a3a169653d73e335856c8e2aa024a533d8e52"
+    },
+    "binary_evaluation_lock": {
+      "path": "artifacts/run04/01_binary_watch/RUN04_SCORE_ONCE_EVALUATION_LOCK.json",
+      "sha256": "7bb37802c82aea0a52af1b32df92981c0b2927ed0bb66e6ab2479ca0a7c78f79"
+    },
+    "snapshot_a_monthly_scores": {
+      "path": "historical_source/snapshot_a_monthly_scores.csv",
+      "sha256": "c1901ec3b1085b324eb35791c6479f942251ea882a7e9021ac5fc81779ab49f7"
+    },
+    "snapshot_b_monthly_scores": {
+      "path": "historical_source/snapshot_b_monthly_scores.csv",
+      "sha256": "c3f727d9b5400d6f06e68678f2d1512c7b9074f876370b9e6138e0f362420a2b"
+    },
+    "feature_panel": {
+      "path": "data/features/variable_directional_v1_A.pkl",
+      "sha256": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8"
+    },
+    "target_policy": {
+      "path": "data/registries/registry_policy_v2.json",
+      "sha256": "2eb538a2f046c218fd27fb16405feec03a1f15817f8ee517051e6e51dd944271"
+    },
+    "event_registry": {
+      "path": "data/registries/registries_event_registry_v2.csv",
+      "sha256": "748985b25603e482b55ef708344a976544326a81c2215967e954ea3a40e169e0"
+    }
+  },
+  "severity": {
+    "model": "pca_short_h_v22",
+    "policy": "min_signal_h12_cap075_age0_p1",
+    "score_column": "v22_min_signal_h12",
+    "alert_threshold": 0.7,
+    "alert_cap": 0.075,
+    "min_signal_age": 0,
+    "persistent_alert_months": 1,
+    "feature_universe": "market_banking_change_mean",
+    "feature_columns": [
+      "v01_change_risk_mean",
+      "v02_change_risk_mean",
+      "v03_change_risk_mean",
+      "v04_change_risk_mean",
+      "v05_change_risk_mean",
+      "v06_change_risk_mean",
+      "v07_change_risk_mean",
+      "v09_change_risk_mean",
+      "v11_change_risk_mean",
+      "v12_change_risk_mean"
+    ],
+    "short_h12": {
+      "family": "logistic elastic-net",
+      "C": 0.1,
+      "l1_ratio": 0.8,
+      "solver": "saga",
+      "class_weight": null,
+      "seed": 42,
+      "top_pairs_k": 4,
+      "imputation": "training median",
+      "scaling": "training StandardScaler",
+      "score_transform": "training empirical CDF"
+    },
+    "pca_signal": {
+      "reference": "pre-holdout H24 positive training months only",
+      "components": "min(5, feature_count, reference_rows-1)",
+      "imputation": "training-reference median",
+      "scaling": "training-reference StandardScaler",
+      "score": "reconstruction MSE transformed by empirical CDF of all pre-holdout training errors",
+      "seed": 42
+    },
+    "combination": "minimum(pca_signal_anomaly, short_h12_risk)",
+    "alert_rule": "binary_signal == 1 and v22_min_signal_h12 >= 0.700"
+  },
+  "snapshots": {
+    "SNAPSHOT_A": {
+      "fit_start": "1981-01-01",
+      "fit_end": "2003-07-01",
+      "score_start": "2005-08-01",
+      "score_end": "2025-12-01",
+      "test_events": [
+        "EVT_GLB_2007_GFC",
+        "EVT_GLB_2010_EURO_DEBT",
+        "EVT_GLB_2023_BANK_STRESS"
+      ]
+    },
+    "SNAPSHOT_B": {
+      "fit_start": "1981-01-01",
+      "fit_end": "2007-07-01",
+      "score_start": "2007-08-01",
+      "score_end": "2025-12-01",
+      "test_events": [
+        "EVT_GLB_2010_EURO_DEBT",
+        "EVT_GLB_2023_BANK_STRESS"
+      ]
+    }
+  },
+  "leakage_guards": {
+    "holdout_event_labels_in_fit": false,
+    "holdout_labels_in_preprocessing": false,
+    "holdout_labels_in_cdf": false,
+    "holdout_labels_in_thresholding": false,
+    "event_labels_evaluation_join_only": true
+  },
+  "selection": {
+    "tuning": false,
+    "tournament": false,
+    "threshold_selection": false,
+    "post_score_change": false
+  },
+  "future_output_schema": [
+    "date",
+    "pca_signal_anomaly",
+    "short_h12_risk",
+    "v22_min_signal_h12",
+    "signal",
+    "eligible",
+    "state",
+    "exclusion_reason",
+    "binary_signal",
+    "alert_signal",
+    "severity_class",
+    "snapshot"
+  ],
+  "execution": {
+    "authorized": false,
+    "mode": "execute-score-once",
+    "authorization_token": "AKCEPTUJE RUN04 SEVERITY V22 SCORE-ONCE V1",
+    "output_directory": "run04_global_severity_v22_score_once_v1"
+  }
+}

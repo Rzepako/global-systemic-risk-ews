@@ -1,0 +1,7 @@
+{
+  "runner": "scripts/02_severity_alert.py",
+  "runner_sha256": "d4b27a7111677930c9c49bc0ee49ba0068205acd6c54220e5c7b5d9b36dc9043",
+  "protocol_sha256": "30096fe28c2248617b469b07c331ff9d2c8417891eceb234b599ae5586933a76",
+  "dry_audit_sha256": "45b9c945bbefed8aa478bab6fcdccbe4f12d322011350a58a12684cb1d1dedd8",
+  "status": "READY_FOR_SEVERITY_SCORE_ONCE_AUTHORIZATION"
+}

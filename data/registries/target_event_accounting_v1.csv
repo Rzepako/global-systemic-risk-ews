@@ -1,0 +1,11 @@
+event_id,included_in_policy_target,strict6_independent_evaluation,diagnostic_only,target_role,onset,acute_end,nominal_h24_start,nominal_h24_end,nominal_h24_months,effective_attributed_positive_months_full_calendar,snapshot_a_training_positive_months,snapshot_b_training_positive_months,generates_effective_positive_target_months,accounting_note
+EVT_GLB_1982_LATAM_DEBT,True,False,False,PRIMARY_CRISIS,1982-08-01,1983-12-01,1980-08-01,1982-07-01,24,24,19,19,True,included target event
+EVT_GLB_1990_NORDIC_BANKING,True,True,False,PRIMARY_CRISIS,1990-07-01,1992-12-01,1988-07-01,1990-06-01,24,24,24,24,True,included target event
+EVT_GLB_1992_ERM,True,False,False,PRIMARY_CRISIS,1992-09-01,1993-08-01,1990-09-01,1992-08-01,24,0,0,0,False,included subphase; zero separately attributed months after overlap precedence
+EVT_GLB_1994_TEQUILA,True,True,False,PRIMARY_CRISIS,1994-12-01,1995-12-01,1992-12-01,1994-11-01,24,15,15,15,True,included target event
+EVT_GLB_1997_ASIAN,True,True,False,PRIMARY_CRISIS,1997-07-01,1998-12-01,1995-07-01,1997-06-01,24,18,18,18,True,included target event
+EVT_GLB_1998_RUSSIA_LTCM,True,False,False,PRIMARY_CRISIS_SUBPHASE,1998-08-01,1998-10-01,1996-08-01,1998-07-01,24,0,0,0,False,included subphase; zero separately attributed months after overlap precedence
+EVT_GLB_2007_GFC,True,True,False,PRIMARY_CRISIS,2007-08-01,2009-06-01,2005-08-01,2007-07-01,24,24,0,24,True,included target event
+EVT_GLB_2010_EURO_DEBT,True,True,False,PRIMARY_CRISIS,2010-05-01,2012-09-01,2008-05-01,2010-04-01,24,10,0,0,True,included target event
+EVT_GLB_2023_BANK_STRESS,True,True,False,PRIMARY_CRISIS,2023-03-01,2023-05-01,2021-03-01,2023-02-01,24,14,0,0,True,included target event
+EVT_GLB_2020_COVID,False,False,True,HARD_EXCLUSION_DIAGNOSTIC,2020-03-01,2020-04-01,2018-03-01,2020-02-01,24,0,0,0,False,hard-excluded; never target

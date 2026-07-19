@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Jeżeli wykorzystujesz kod lub wyniki, zacytuj pracę magisterską i to repozytorium."
+title: "Jak rozpoznawać zagrożenie kryzysem finansowym? Od wykrywania podatności do interpretacji ryzyka w globalnym, warstwowym systemie wczesnego ostrzegania"
+type: software
+authors:
+  - family-names: "Gumuła"
+    given-names: "Jakub"
+version: 1.0.0
+date-released: 2026-07-19
+abstract: "Kod i zamrożone wyniki globalnego, warstwowego systemu EWS opisanego w pracy magisterskiej."

@@ -1,0 +1,161 @@
+{
+  "protocol_id": "RUN04_MATERIALIZATION_TRAINING_SIDE_SIGNATURE_PREP_PROTOCOL_LOCK_V1",
+  "status": "LOCKED_AWAITING_TRAINING_SIDE_SIGNATURE_PREP_AUTHORIZATION",
+  "created_at": "2026-07-02T00:00:00+02:00",
+  "identity": {
+    "head": "event_signature_prototype_cosine",
+    "classes": [
+      "MARKET_LED",
+      "INSTITUTIONAL_BALANCE_LED"
+    ],
+    "forbidden_final_class": "INSTITUTIONAL_BALANCE_SHEET_LED"
+  },
+  "inputs": {
+    "snapshot_a_model": {
+      "path": "artifacts/run04/01_binary_watch/snapshot_a_model.joblib",
+      "sha256": "38874f36d768e8694318b3a1346284eea7f2aa0aabd3d9f6b218929f52faa17e"
+    },
+    "snapshot_b_model": {
+      "path": "artifacts/run04/01_binary_watch/snapshot_b_model.joblib",
+      "sha256": "fe3cc3b2634dcc2a0ff1b46d776375d186830c1b58955d1d442b3971af6bf44d"
+    },
+    "feature_panel": {
+      "path": "data/features/variable_directional_v1_A.pkl",
+      "sha256": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8"
+    },
+    "target_policy": {
+      "path": "data/registries/registry_policy_v2.json",
+      "sha256": "2eb538a2f046c218fd27fb16405feec03a1f15817f8ee517051e6e51dd944271"
+    },
+    "event_registry": {
+      "path": "data/registries/registries_event_registry_v2.csv",
+      "sha256": "748985b25603e482b55ef708344a976544326a81c2215967e954ea3a40e169e0"
+    },
+    "binary_protocol": {
+      "path": "artifacts/run04/RUN04_GLOBAL_FROZEN_OOF_PROTOCOL_LOCK_V1.json",
+      "sha256": "f1e95bc5a1f05e452c4c0895718a3a169653d73e335856c8e2aa024a533d8e52"
+    },
+    "binary_evaluation": {
+      "path": "artifacts/run04/01_binary_watch/RUN04_SCORE_ONCE_EVALUATION_LOCK.json",
+      "sha256": "7bb37802c82aea0a52af1b32df92981c0b2927ed0bb66e6ab2479ca0a7c78f79"
+    },
+    "severity_score_once": {
+      "path": "artifacts/run04/02_severity_alert/RUN04_SEVERITY_V22_SCORE_ONCE_LOCK.json",
+      "sha256": "1bd223e95605cce17059a68c66d36a4e3be221aa8b437ec587d71181ef17fbe7"
+    },
+    "transmission_score_once": {
+      "path": "artifacts/run04/03_transmission_attribution/RUN04_TRANSMISSION_ATTRIBUTION_SCORE_ONCE_LOCK.json",
+      "sha256": "ecb13ad30554e10407a204ce2ece1b1af4d0d4f7f1466b88472ce402bedd9c1b"
+    },
+    "recovered_materialization_builder": {
+      "path": "scripts/selection_materialization_architecture.py",
+      "sha256": "130d6c93e4b991eadf4b6bde9e88ec886ec41515f12f2151f2d775f5766a46c7"
+    },
+    "training_side_audit": {
+      "path": "historical_source/RUN04_MATERIALIZATION_TRAINING_SIDE_PROTOTYPE_SIGNATURE_AUDIT_V1.json",
+      "sha256": "6a924ef8e6e57f5ab98e0f4f984eba7061c318666d4d80fe64d5d5cf3e911541"
+    }
+  },
+  "snapshots": {
+    "SNAPSHOT_A": {
+      "model_path": "artifacts/run04/01_binary_watch/snapshot_a_model.joblib",
+      "allowed_prototypes": [
+        "EVT_GLB_1990_NORDIC_BANKING",
+        "EVT_GLB_1994_TEQUILA",
+        "EVT_GLB_1997_ASIAN"
+      ],
+      "excluded": [
+        "EVT_GLB_2007_GFC",
+        "EVT_GLB_2010_EURO_DEBT",
+        "EVT_GLB_2023_BANK_STRESS"
+      ]
+    },
+    "SNAPSHOT_B": {
+      "model_path": "artifacts/run04/01_binary_watch/snapshot_b_model.joblib",
+      "allowed_prototypes": [
+        "EVT_GLB_1990_NORDIC_BANKING",
+        "EVT_GLB_1994_TEQUILA",
+        "EVT_GLB_1997_ASIAN"
+      ],
+      "excluded": [
+        "EVT_GLB_2007_GFC",
+        "EVT_GLB_2010_EURO_DEBT",
+        "EVT_GLB_2023_BANK_STRESS"
+      ]
+    }
+  },
+  "prototype_events": [
+    {
+      "event_id": "EVT_GLB_1990_NORDIC_BANKING",
+      "onset": "1990-07-01",
+      "materialization_class": "INSTITUTIONAL_BALANCE_LED"
+    },
+    {
+      "event_id": "EVT_GLB_1994_TEQUILA",
+      "onset": "1994-12-01",
+      "materialization_class": "MARKET_LED"
+    },
+    {
+      "event_id": "EVT_GLB_1997_ASIAN",
+      "onset": "1997-07-01",
+      "materialization_class": "MARKET_LED"
+    }
+  ],
+  "binary_threshold": 0.675,
+  "horizon_months": 24,
+  "signature_inputs": [
+    "standardized_feature_value",
+    "model_coefficient",
+    "coefficient_by_value_contribution",
+    "raw_probability",
+    "risk_score",
+    "binary_signal"
+  ],
+  "signature_aggregation": {
+    "month_filter": "binary_signal == 1 in H24 pre-onset",
+    "statistics": [
+      "median",
+      "q25",
+      "q75",
+      "iqr",
+      "last_minus_median"
+    ],
+    "feature_space": "snapshot-specific locked interaction design",
+    "feature_selection": "none at prep stage"
+  },
+  "guards": {
+    "historical_oof_signatures_used": false,
+    "holdout_labels_used": false,
+    "future_labels_used": false,
+    "model_refit": false,
+    "threshold_tuning": false,
+    "forbidden_predictive_inputs": [
+      "event_id",
+      "event_name",
+      "target",
+      "label",
+      "onset",
+      "lead",
+      "future",
+      "severity_class",
+      "primary_transmission_channel",
+      "transmission",
+      "materialization_class"
+    ]
+  },
+  "outputs": {
+    "directory": "run04_materialization_training_side_signature_prep_v1",
+    "holdout_predictions": false,
+    "files": [
+      "RUN04_MATERIALIZATION_TRAINING_SIDE_SIGNATURE_PREP_LOCK.json",
+      "run04_training_side_prototype_signatures.csv",
+      "run04_training_side_prototype_contributions_long.csv",
+      "run04_training_side_prototype_event_windows.csv",
+      "run04_training_side_prototype_signature_report.md"
+    ]
+  },
+  "execution": {
+    "authorized": false,
+    "authorization_token": "AKCEPTUJE RUN04 TRAINING SIDE SIGNATURE PREP V1"
+  }
+}

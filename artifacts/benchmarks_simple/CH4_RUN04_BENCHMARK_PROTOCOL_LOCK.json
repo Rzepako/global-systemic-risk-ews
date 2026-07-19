@@ -1,0 +1,28 @@
+{
+  "status": "LOCKED_BEFORE_BENCHMARK_EXECUTION",
+  "seed": 20260706,
+  "random_repetitions": 2000,
+  "run04_protocol_sha256": "f1e95bc5a1f05e452c4c0895718a3a169653d73e335856c8e2aa024a533d8e52",
+  "run04_runner_sha256": "b9cdc1c86a01f355863b5e4cddd545539427e1662ba153f0e2259d1125c52603",
+  "feature_columns": [
+    "v01_change_risk_mean",
+    "v02_change_risk_mean",
+    "v03_change_risk_mean",
+    "v04_change_risk_mean",
+    "v05_change_risk_mean",
+    "v06_change_risk_mean",
+    "v07_change_risk_mean",
+    "v09_change_risk_mean",
+    "v11_change_risk_mean",
+    "v12_change_risk_mean"
+  ],
+  "candidates": {
+    "run04_interaction_logit": "locked Run04 outputs; no refit",
+    "always_calm": "signal=0",
+    "always_alert": "signal=1",
+    "random_same_burden": "uniform placement without replacement; signal count equals Run04",
+    "equal_weight_index": "training median, StandardScaler, mean of ten directional features, training empirical CDF, threshold 0.675",
+    "elasticnet_no_interactions": "ten directional features, C=0.1, l1_ratio=0.8, SAGA, seed 42, training CDF, threshold 0.675"
+  },
+  "claim_ceiling": "post-hoc controlled benchmark audit; not model reselection and not independent external validation"
+}

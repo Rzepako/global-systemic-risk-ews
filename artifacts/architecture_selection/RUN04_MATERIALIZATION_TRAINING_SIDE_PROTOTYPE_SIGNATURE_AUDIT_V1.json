@@ -1,0 +1,113 @@
+{
+  "audit_id": "RUN04_MATERIALIZATION_TRAINING_SIDE_PROTOTYPE_SIGNATURE_AUDIT_V1",
+  "status": "TRAINING_SIDE_PROTOTYPE_SIGNATURES_RECONSTRUCTABLE",
+  "created_at": "2026-07-02T00:00:00+02:00",
+  "execution_performed": false,
+  "materialization_predictions_created": false,
+  "question_answer": "Yes. Each frozen snapshot model can be applied without refit to its own training-side H24 prototype windows. Stored design medians, imputer, scaler, coefficients and training probability reference produce contributions and signal-month masks in the same snapshot-specific space as holdout attribution.",
+  "artifacts": {
+    "feature_panel": {
+      "path": "approved_reconstruction_artifacts/feature_contract/feature_build/variable_directional_v1_A.pkl",
+      "sha256": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8",
+      "date_min": "1965-01-01",
+      "date_max": "2025-12-01"
+    },
+    "snapshot_a_model": {
+      "path": "run04_global_frozen_oof_score_once_v1/snapshot_a_model.joblib",
+      "sha256": "38874f36d768e8694318b3a1346284eea7f2aa0aabd3d9f6b218929f52faa17e"
+    },
+    "snapshot_b_model": {
+      "path": "run04_global_frozen_oof_score_once_v1/snapshot_b_model.joblib",
+      "sha256": "fe3cc3b2634dcc2a0ff1b46d776375d186830c1b58955d1d442b3971af6bf44d"
+    }
+  },
+  "checks": [
+    {
+      "id": 1,
+      "check": "Frozen Snapshot A and B model artifacts exist",
+      "pass": true
+    },
+    {
+      "id": 2,
+      "check": "Stored design medians, imputer, StandardScaler, coefficients and training CDF reference are available",
+      "pass": true
+    },
+    {
+      "id": 3,
+      "check": "Feature panel covers all three H24 prototype windows with 24 observed rows each",
+      "pass": true
+    },
+    {
+      "id": 4,
+      "check": "Each snapshot's six locked interaction columns reconstruct exactly for all prototype months",
+      "pass": true
+    },
+    {
+      "id": 5,
+      "check": "Stored preprocessor yields finite standardized values without fit",
+      "pass": true,
+      "accounting": "864/864 finite cells across 2 snapshots x 3 events x 24 months x 6 features"
+    },
+    {
+      "id": 6,
+      "check": "Frozen coefficients yield finite coefficient-by-value contributions",
+      "pass": true,
+      "accounting": "864/864 finite cells"
+    },
+    {
+      "id": 7,
+      "check": "Prototype labels obey snapshot chronology",
+      "pass": true,
+      "allowed": [
+        "EVT_GLB_1990_NORDIC_BANKING",
+        "EVT_GLB_1994_TEQUILA",
+        "EVT_GLB_1997_ASIAN"
+      ]
+    },
+    {
+      "id": 8,
+      "check": "No evaluated holdout event supplies its own prototype label",
+      "pass": true
+    },
+    {
+      "id": 9,
+      "check": "Historical Run03 OOF signatures are not substituted",
+      "pass": true
+    },
+    {
+      "id": 10,
+      "check": "Future runner can be restricted to prototype/signature evidence only",
+      "pass": true
+    }
+  ],
+  "signal_month_accounting": {
+    "SNAPSHOT_A": {
+      "EVT_GLB_1990_NORDIC_BANKING": 8,
+      "EVT_GLB_1994_TEQUILA": 4,
+      "EVT_GLB_1997_ASIAN": 2
+    },
+    "SNAPSHOT_B": {
+      "EVT_GLB_1990_NORDIC_BANKING": 14,
+      "EVT_GLB_1994_TEQUILA": 6,
+      "EVT_GLB_1997_ASIAN": 7
+    }
+  },
+  "methodological_boundary": {
+    "interpretation": "Training-side in-sample prototype evidence under each final frozen snapshot model; not OOF evidence and not independent validation.",
+    "no_refit": true,
+    "no_holdout_label_use": true,
+    "no_future_label_use": true,
+    "no_historical_oof_substitution": true,
+    "limitation": "INSTITUTIONAL_BALANCE_LED has one admissible prototype event; this is mathematically sufficient for a centroid but substantively fragile."
+  },
+  "exact_next_step_plan": [
+    "Create a separately locked self-contained prototype-signature runner.",
+    "Hash the two model joblibs, feature panel, binary protocol and materialization label-availability table.",
+    "For each snapshot and allowed event, reconstruct its H24 interaction design using stored raw medians.",
+    "Apply only the stored imputer and scaler, then multiply standardized values by frozen coefficients.",
+    "Use stored training_raw_probabilities and binary threshold 0.675 to retain frozen training-side signal months.",
+    "Aggregate only those months with the locked robust signature statistics: median, q25, q75, IQR and last-minus-median.",
+    "Write prototype evidence and integrity locks only; do not classify holdout events.",
+    "Require separate human authorization before any prototype-signature execution and another authorization before materialization prediction."
+  ]
+}

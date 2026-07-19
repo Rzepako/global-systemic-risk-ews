@@ -1,0 +1,13 @@
+component,artifact,present,blocking,note
+winner model identity,selected_model/foldsafe source,True,False,exact approved logic available
+fold-local univariate ranking,selected_model/foldsafe source,True,False,exact approved logic available
+fold-local top_pairs_k4,selected_model/foldsafe source,True,False,exact approved logic available
+design matrix construction,selected_model/foldsafe source,True,False,exact approved logic available
+elastic-net sparse fit,selected_model/foldsafe source,True,False,exact approved logic available
+median imputation,selected_model/foldsafe source,True,False,exact approved logic available
+standard scaling,selected_model/foldsafe source,True,False,exact approved logic available
+empirical CDF implementation,selected_model/foldsafe source,True,False,exact approved logic available
+market_banking feature selector,selected_model/foldsafe source,True,False,exact approved logic available
+fixed seed,selected_model/foldsafe source,True,False,exact approved logic available
+single threshold grid contains 0.675,selected_model/foldsafe source,True,False,exact approved logic available
+original winner script direct imports,run03_binary_architecture_selection.py,False,False,original script is not directly runnable in isolation; protocol runner must vendor only the exact approved functions listed above

@@ -1,0 +1,170 @@
+{
+  "status": "POST_HOC_LAYERED_BRANCH_COMPLETE_SNAPSHOT_AWARE",
+  "claim_ceiling": "post-hoc architecture substitution audit; never untouched validation",
+  "binary_metrics": [
+    {
+      "candidate": "klr_snapshot_available_layered_binary",
+      "snapshot": "SNAPSHOT_A",
+      "eligible_months": 113,
+      "positive_months": 48,
+      "signal_months": 22,
+      "signal_rate": 0.19469026548672566,
+      "precision": 0.9545454545454546,
+      "recall": 0.4375,
+      "f1": 0.6,
+      "balanced_accuracy": 0.7110576923076923,
+      "mcc": 0.5269585329736648,
+      "pr_auc": 0.8307543981635894,
+      "roc_auc": 0.798397435897436,
+      "event_coverage": 1.0,
+      "events_hit": 3,
+      "events_total": 3,
+      "median_lead": 10.0,
+      "signal_blocks": 5,
+      "false_alert_months": 1,
+      "false_alert_blocks": 1,
+      "median_signal_block_length": 1.0,
+      "max_signal_block_length": 14,
+      "feature_count": 108
+    },
+    {
+      "candidate": "klr_snapshot_available_layered_binary",
+      "snapshot": "SNAPSHOT_B",
+      "eligible_months": 88,
+      "positive_months": 23,
+      "signal_months": 23,
+      "signal_rate": 0.26136363636363635,
+      "precision": 0.9565217391304348,
+      "recall": 0.9565217391304348,
+      "f1": 0.9565217391304348,
+      "balanced_accuracy": 0.9705685618729097,
+      "mcc": 0.9411371237458194,
+      "pr_auc": 0.9869582528372698,
+      "roc_auc": 0.9953177257525083,
+      "event_coverage": 1.0,
+      "events_hit": 2,
+      "events_total": 2,
+      "median_lead": 11.5,
+      "signal_blocks": 4,
+      "false_alert_months": 1,
+      "false_alert_blocks": 1,
+      "median_signal_block_length": 4.0,
+      "max_signal_block_length": 14,
+      "feature_count": 120
+    }
+  ],
+  "severity_metrics": [
+    {
+      "candidate": "klr_snapshot_available_severity_alert",
+      "snapshot": "SNAPSHOT_A",
+      "eligible_months": 113,
+      "positive_months": 48,
+      "signal_months": 12,
+      "signal_rate": 0.10619469026548672,
+      "precision": 0.9166666666666666,
+      "recall": 0.22916666666666666,
+      "f1": 0.36666666666666664,
+      "balanced_accuracy": 0.6068910256410257,
+      "mcc": 0.3430024538360688,
+      "pr_auc": 0.7167562773268735,
+      "roc_auc": 0.7560897435897436,
+      "event_coverage": 0.6666666666666666,
+      "events_hit": 2,
+      "events_total": 3,
+      "median_lead": 12.0,
+      "signal_blocks": 4,
+      "false_alert_months": 1,
+      "false_alert_blocks": 1,
+      "median_signal_block_length": 3.0,
+      "max_signal_block_length": 5,
+      "feature_count": 108
+    },
+    {
+      "candidate": "klr_snapshot_available_severity_alert",
+      "snapshot": "SNAPSHOT_B",
+      "eligible_months": 88,
+      "positive_months": 23,
+      "signal_months": 14,
+      "signal_rate": 0.1590909090909091,
+      "precision": 0.9285714285714286,
+      "recall": 0.5652173913043478,
+      "f1": 0.7027027027027027,
+      "balanced_accuracy": 0.7749163879598662,
+      "mcc": 0.6604977514992315,
+      "pr_auc": 0.6243368448384163,
+      "roc_auc": 0.5993311036789297,
+      "event_coverage": 1.0,
+      "events_hit": 2,
+      "events_total": 2,
+      "median_lead": 11.5,
+      "signal_blocks": 4,
+      "false_alert_months": 1,
+      "false_alert_blocks": 1,
+      "median_signal_block_length": 3.5,
+      "max_signal_block_length": 6,
+      "feature_count": 120
+    }
+  ],
+  "layer_details": {
+    "SNAPSHOT_A": {
+      "feature_count": 108,
+      "prototype_sources": [
+        {
+          "event_id": "EVT_GLB_1990_NORDIC_BANKING",
+          "class": "INSTITUTIONAL_BALANCE_LED",
+          "signal_months": 18
+        },
+        {
+          "event_id": "EVT_GLB_1994_TEQUILA",
+          "class": "MARKET_LED",
+          "signal_months": 2
+        }
+      ],
+      "severity_top_features": [
+        "v15_level_risk_share15",
+        "v15_level_risk_q75",
+        "v15_level_risk_mean",
+        "v09_level_risk_q75"
+      ]
+    },
+    "SNAPSHOT_B": {
+      "feature_count": 120,
+      "prototype_sources": [
+        {
+          "event_id": "EVT_GLB_1990_NORDIC_BANKING",
+          "class": "INSTITUTIONAL_BALANCE_LED",
+          "signal_months": 19
+        },
+        {
+          "event_id": "EVT_GLB_1994_TEQUILA",
+          "class": "MARKET_LED",
+          "signal_months": 13
+        }
+      ],
+      "severity_top_features": [
+        "v15_level_risk_mean",
+        "v15_level_risk_q75",
+        "systemic_level_risk_mean__r3",
+        "v15_level_risk_share15"
+      ]
+    }
+  },
+  "output_hashes": {
+    "KLR_LAYERED_BINARY_METRICS.csv": "a210cff57b9d77e2028403debf44f3311996f1622766554e32637de09fabad69",
+    "KLR_LAYERED_BRANCH_PROTOCOL_LOCK.json": "1dd3ce0b12fcf256b887e869d33bbc6a5790938f8c7b6c89d1c063f783c4329f",
+    "KLR_LAYERED_BRANCH_RESULT_LOCK.json": "33a28cbc0b25a331eded494455ef113217d02a5c2d289f374dcbe7655a162179",
+    "KLR_LAYERED_MATERIALIZATION_EVENT_RESULTS.csv": "1b8207dae773276c9307c49b4979193306818f820d4eab15f3da12a46855b811",
+    "KLR_LAYERED_SEVERITY_METRICS.csv": "b1f8f9f60f5b7ef5e52cc00719db6f9853bfa4d7b237617545499f2624e7aa7a",
+    "KLR_LAYERED_TRANSMISSION_EVENT_SUMMARY.csv": "3309b6b586dcde638ce2726ab9d0dea55a0a60933483fd3294a7bfea3962b971",
+    "snapshot_a_binary_monthly.csv": "b2b37db4f2760607a50ec05c422c2d9792c6e221ca819d1a795f1ba380ffcaea",
+    "snapshot_a_klr_feature_lock.csv": "26396ab73c0e4ceb26cf84135cbd2b3dd95e5ceaa0f18112f9c3c95e07085aae",
+    "snapshot_a_layered_monthly.csv": "40c2a62f4a0d3107a263c0d79526bdb821a8979f3c3dcfe0b7ee668e8667a3c4",
+    "snapshot_a_layer_models.joblib": "4b51d3aa74c7b92c20af34481866f8d06b1257c30e223b797fd9898ea5fc898c",
+    "snapshot_a_transmission_monthly.csv": "ccff06f6d609e8ef36f6d277b6fbe9f2fa0670d76682e156a9b108f38768748c",
+    "snapshot_b_binary_monthly.csv": "bad920f5d4f0c2320562cede6d1ecda7f7a5c8ac38ee4c636e97e6eaf51ea774",
+    "snapshot_b_klr_feature_lock.csv": "69423ff0b566df4623e1bb2a966c59f422dab2abb9aa0af4e101b5055f147481",
+    "snapshot_b_layered_monthly.csv": "c43308b0d59762ba9ff9457a20a2116b383ee78be3c8974a9c7d29928213fdd1",
+    "snapshot_b_layer_models.joblib": "f9e63ef794ec79fa79ae6603f45a19ee54da72f9e8e251f233d52e00fe4cc456",
+    "snapshot_b_transmission_monthly.csv": "d050651ee3f61a1238fb10da9a4acd2240a3c102281ff8e5d5601d69cc372abf"
+  }
+}

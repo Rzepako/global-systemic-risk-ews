@@ -1,0 +1,6 @@
+snapshot,block_id,start_date,end_date,block_length_months,eligible_signal_months,ineligible_signal_months,state,event_id,signal_categories,dominant_category,min_risk_score,max_risk_score,mean_risk_score,signal_months
+SNAPSHOT_B,SNAPSHOT_B_SIG_001,2014-12-01,2014-12-01,1,1,0,calm,,calm_false_alert:1,calm_false_alert,0.9693251533742332,0.9693251533742332,0.9693251533742332,2014-12
+SNAPSHOT_B,SNAPSHOT_B_SIG_002,2015-12-01,2015-12-01,1,1,0,calm,,calm_false_alert:1,calm_false_alert,0.9693251533742332,0.9693251533742332,0.9693251533742332,2015-12
+SNAPSHOT_B,SNAPSHOT_B_SIG_003,2016-02-01,2016-03-01,2,2,0,calm,,calm_false_alert:2,calm_false_alert,0.6932515337423313,0.7055214723926381,0.6993865030674846,2016-02|2016-03
+SNAPSHOT_B,SNAPSHOT_B_SIG_004,2019-09-01,2019-09-01,1,1,0,calm,,calm_false_alert:1,calm_false_alert,0.6809815950920245,0.6809815950920245,0.6809815950920245,2019-09
+SNAPSHOT_B,SNAPSHOT_B_SIG_005,2019-12-01,2019-12-01,1,1,0,calm,,calm_false_alert:1,calm_false_alert,0.9693251533742332,0.9693251533742332,0.9693251533742332,2019-12

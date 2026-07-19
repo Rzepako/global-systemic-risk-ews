@@ -1,0 +1,6 @@
+﻿snapshot,event_id,event_name,onset,binary_watch_hit,first_watch,watch_lead_months,severity_alert_hit,first_alert,alert_lead_months,transmission_channel,materialization_predicted_class,materialization_reference_class_if_reported,materialization_correct_if_reported,notes
+SNAPSHOT_A,EVT_GLB_2007_GFC,Global Financial Crisis,2007-08-01,1,2006-07-01,13.0,1,2007-04-01,4,market,MARKET_LED,,,Reference class not joined in final score-once output; no post-prediction accuracy claim.
+SNAPSHOT_A,EVT_GLB_2010_EURO_DEBT,Euro-area sovereign-bank crisis,2010-05-01,0,,,0,,,,,,,No eligible watch; technical signature is excluded from event-level transmission and materialization interpretation.
+SNAPSHOT_A,EVT_GLB_2023_BANK_STRESS,March 2023 bank stress,2023-03-01,1,2022-12-01,3.0,1,2022-12-01,3,market,MARKET_LED,,,Reference class not joined in final score-once output; no post-prediction accuracy claim.
+SNAPSHOT_B,EVT_GLB_2010_EURO_DEBT,Euro-area sovereign-bank crisis,2010-05-01,1,2009-10-01,7,1,2009-10-01,7,mixed,INSTITUTIONAL_BALANCE_LED,,,Reference class not joined in final score-once output; no post-prediction accuracy claim.
+SNAPSHOT_B,EVT_GLB_2023_BANK_STRESS,March 2023 bank stress,2023-03-01,1,2022-12-01,3,1,2022-12-01,3,mixed,INSTITUTIONAL_BALANCE_LED,,,Reference class not joined in final score-once output; no post-prediction accuracy claim.

@@ -1,0 +1,391 @@
+{
+  "status": "RUN03_OOF_WINNING_ARCHITECTURE_FROZEN_V1",
+  "created_at": "2026-07-02T18:00:50",
+  "purpose": "Isolated accepted Run03 OOF presentation architecture. Not a full project tree.",
+  "claim_status": {
+    "oof": "ARCHITECTURE_DEVELOPMENT_OOF",
+    "holdout": "NOT_INCLUDED",
+    "external_validation": "NOT_CLAIMED"
+  },
+  "hard_rule_for_agents": "Do not scan parent Run03 folders. Do not import alternative models. Do not use any artifact not copied into this frozen folder unless the human explicitly adds it.",
+  "binary_ews": {
+    "layer_role": "main binary EWS / watch signal",
+    "selected_model_id": "ablogit_market_banking_change_mean_top_pairs_k4_elasticnet_C0.1_r0.8",
+    "model_family": "regularized logistic / elastic-net sparse binary classifier",
+    "feature_universe": "market_banking_change_mean + fold-local top_pairs_k4 interactions",
+    "threshold": 0.675,
+    "policy_cap": 0.4,
+    "threshold_variant": "single_threshold",
+    "selection_criterion": "balanced_month_event_under_cap",
+    "headline_oof_metrics": {
+      "event_recall": "6/6",
+      "mean_f1": 0.846626,
+      "precision": 0.907895,
+      "recall": 0.793103,
+      "specificity": 0.933333,
+      "balanced_accuracy": 0.863218,
+      "mcc": 0.739463,
+      "pr_auc": 0.917204,
+      "roc_auc": 0.893596,
+      "source_lock_signal_rate": 0.3958333333
+    },
+    "headline_strict_eval_events": [
+      "EVT_GLB_1990_NORDIC_BANKING",
+      "EVT_GLB_1994_TEQUILA",
+      "EVT_GLB_1997_ASIAN",
+      "EVT_GLB_2007_GFC",
+      "EVT_GLB_2010_EURO_DEBT",
+      "EVT_GLB_2023_BANK_STRESS"
+    ],
+    "known_open_issue": "The exact binary training target contract must not be inferred from the messy parent tree. If needed, audit only artifacts copied into this frozen folder or ask the human for more source files. Do not silently switch from strict6 headline evaluation to policy9 training target."
+  },
+  "canonical_source_lock": {
+    "source_path_in_original_project": "run03_global_transmission_layer_v1/monthly_model_derived_transmission.csv",
+    "score_col": "raw_score_refit",
+    "signal_col": "binary_signal",
+    "alert_col": "alert_signal",
+    "rows": 384,
+    "signal_months": 152,
+    "signal_rate": 0.3958333333,
+    "alert_months": 26
+  },
+  "severity": {
+    "selected_method": "pca_short_h_v22 / min_signal_h12_cap075_age0_p1",
+    "category": "hybrid anomaly-supervised warning layer",
+    "alert_threshold": 0.7,
+    "alert_rate": 0.067708,
+    "event_recall": "6/6",
+    "useful_alert_h12": "5/6",
+    "useful_alert_h18": "6/6",
+    "mean_alert_lead_months": 9.1667,
+    "mean_watch_lead_months": 13.1667,
+    "h12_precision": 0.846154,
+    "hard_rule": "Severity is not an input to materialization."
+  },
+  "transmission": {
+    "category": "model-derived attribution layer / post-hoc interpretability",
+    "signal_blocks": 24,
+    "mean_usable_attribution_coverage": 0.628571,
+    "unresolved_block_rate": 0.333333,
+    "mixed_block_rate": 0.166667,
+    "labels": "banking 6, market 6, mixed 4, unresolved 8",
+    "ready_for_final_claims": false,
+    "hard_rule": "Transmission is independent and is not an input to materialization."
+  },
+  "materialization": {
+    "classes": [
+      "MARKET_LED",
+      "INSTITUTIONAL_BALANCE_LED"
+    ],
+    "forbidden_class_name": "INSTITUTIONAL_BALANCE_SHEET_LED",
+    "category": "prototype-based supervised classifier / interpretable pattern recognition",
+    "main_method": "event_signature_prototype_cosine with fold-local feature selection",
+    "diagnostic_logo_metrics": {
+      "strict_prefix_rows": 69,
+      "strict_events": 6,
+      "class_counts": "INSTITUTIONAL_BALANCE_LED 40, MARKET_LED 29",
+      "event_accuracy": 0.833333,
+      "balanced_accuracy": 0.875,
+      "mcc": 0.707107,
+      "error": "EVT_GLB_2010_EURO_DEBT"
+    },
+    "temporal_audit": {
+      "method": "robust centroid cosine variant, abom133-like",
+      "rolling_event_n": 4,
+      "rolling_event_accuracy": 1.0,
+      "rolling_balanced_accuracy": 1.0,
+      "rolling_mcc": 1.0,
+      "correct_events": [
+        "Asian",
+        "GFC",
+        "Euro Debt",
+        "2023 Bank Stress"
+      ],
+      "skipped_events": "Nordic no prior events; Tequila one-class prior history"
+    },
+    "hard_rule": "Materialization must not use transmission outputs or severity_class as features."
+  },
+  "architecture": {
+    "correct": "canonical final EWS signal-block evidence -> independent transmission head AND independent materialization head",
+    "forbidden": "signal -> transmission -> materialization"
+  },
+  "forbidden_predictive_features": [
+    "event_id",
+    "event_name",
+    "event_label",
+    "event_family",
+    "crisis_family",
+    "onset",
+    "onset_date",
+    "linked_event_onset",
+    "months_to_onset",
+    "lead",
+    "future",
+    "target",
+    "y",
+    "label",
+    "materialization",
+    "materialization_class",
+    "linked_materialization_class",
+    "primary_transmission_channel",
+    "linked_transmission_class",
+    "severity_class",
+    "fold_outcome"
+  ],
+  "project_root": "historical_project_root",
+  "artifacts": [
+    {
+      "layer": "presentation_audit",
+      "role": "global OOF presentation audit report",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_global_oof_presentation_bundle_v1/RUN03_GLOBAL_OOF_PRESENTATION_AUDIT_V1_REPORT.md",
+      "dst": "00_presentation_audit/RUN03_GLOBAL_OOF_PRESENTATION_AUDIT_V1_REPORT.md",
+      "size_bytes": 12323,
+      "sha256": "3998394aa923f63c6cf69fa6b741d35dcffc615abb23ab5d1fcea16b0b62a843"
+    },
+    {
+      "layer": "presentation_audit",
+      "role": "global OOF presentation audit lock",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_global_oof_presentation_bundle_v1/RUN03_GLOBAL_OOF_PRESENTATION_AUDIT_V1_LOCK.json",
+      "dst": "00_presentation_audit/RUN03_GLOBAL_OOF_PRESENTATION_AUDIT_V1_LOCK.json",
+      "size_bytes": 6681,
+      "sha256": "3e2cb5ed8893a0dfbce512091669bb80173d5fe2fb365c5dbc30c763826cc047"
+    },
+    {
+      "layer": "presentation_audit",
+      "role": "layer coverage report",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_global_oof_presentation_bundle_v1/RUN03_GLOBAL_OOF_PRESENTATION_AUDIT_V1_1_LAYER_COVERAGE_REPORT.md",
+      "dst": "00_presentation_audit/RUN03_GLOBAL_OOF_PRESENTATION_AUDIT_V1_1_LAYER_COVERAGE_REPORT.md",
+      "size_bytes": 6223,
+      "sha256": "865ded00655f8864243d2798acd58c7a9970766d0c53748c0404a600bc0c3811"
+    },
+    {
+      "layer": "presentation_audit",
+      "role": "layer coverage lock",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_global_oof_presentation_bundle_v1/RUN03_GLOBAL_OOF_PRESENTATION_AUDIT_V1_1_LAYER_COVERAGE_LOCK.json",
+      "dst": "00_presentation_audit/RUN03_GLOBAL_OOF_PRESENTATION_AUDIT_V1_1_LAYER_COVERAGE_LOCK.json",
+      "size_bytes": 644,
+      "sha256": "f25ebaaac67cce18c55e43e033403d2e47c1df253fa83b6861b59c419ebd7de1"
+    },
+    {
+      "layer": "source_lock",
+      "role": "pipeline source lock report",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_pipeline_source_lock_v1/RUN03_PIPELINE_SOURCE_LOCK_V1_REPORT.md",
+      "dst": "01_source_lock/RUN03_PIPELINE_SOURCE_LOCK_V1_REPORT.md",
+      "size_bytes": 2413,
+      "sha256": "045c72ed74c172ebb45ca1965379d310bc1b74342893894b7c4877e2af839e25"
+    },
+    {
+      "layer": "source_lock",
+      "role": "pipeline source manifest",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_pipeline_source_lock_v1/run03_pipeline_source_manifest.json",
+      "dst": "01_source_lock/run03_pipeline_source_manifest.json",
+      "size_bytes": 2940,
+      "sha256": "176ad06f9bdb9797edff0a80e80e69fbb04f6ca6438ae659e20b7168bf441f69"
+    },
+    {
+      "layer": "source_lock",
+      "role": "pipeline source lock json",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_pipeline_source_lock_v1/RUN03_PIPELINE_SOURCE_LOCK_V1_LOCK.json",
+      "dst": "01_source_lock/RUN03_PIPELINE_SOURCE_LOCK_V1_LOCK.json",
+      "size_bytes": 699,
+      "sha256": "c76d63246ed014a260b91620c883e7b07c59dded0d98e099e92cd2f438330ae0"
+    },
+    {
+      "layer": "binary_ews",
+      "role": "binary OOF source report containing selected architecture context",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_binary_architecture_selection/RUN03_BINARY_ARCHITECTURE_SELECTION_REPORT.md",
+      "dst": "02_binary_ews/RUN03_BINARY_ARCHITECTURE_SELECTION_REPORT.md",
+      "size_bytes": 259681,
+      "sha256": "6b0cd018ad55580a44de72c078b581db10e9a9d5d045c72116595ea4f98685fd"
+    },
+    {
+      "layer": "severity",
+      "role": "severity decision audit report",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_global_severity_decision_audit/RUN03_GLOBAL_SEVERITY_DECISION_AUDIT_REPORT.md",
+      "dst": "03_severity/RUN03_GLOBAL_SEVERITY_DECISION_AUDIT_REPORT.md",
+      "size_bytes": 15273,
+      "sha256": "c5e06412c3c04f1a3284063f3ff6f9b4df213eeda6675a59345453569a5a4880"
+    },
+    {
+      "layer": "severity",
+      "role": "severity decision audit lock",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_global_severity_decision_audit/RUN03_GLOBAL_SEVERITY_DECISION_AUDIT_LOCK.json",
+      "dst": "03_severity/RUN03_GLOBAL_SEVERITY_DECISION_AUDIT_LOCK.json",
+      "size_bytes": 1510,
+      "sha256": "2eb366feb90f1351e3a36e381b54d5dadb1d2d478c57cb3e5ef394598b4cfd7f"
+    },
+    {
+      "layer": "severity",
+      "role": "severity v22 technical report",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_global_severity_layer_v22/RUN03_GLOBAL_SEVERITY_LAYER_V22_REPORT.md",
+      "dst": "03_severity/RUN03_GLOBAL_SEVERITY_LAYER_V22_REPORT.md",
+      "size_bytes": 35231,
+      "sha256": "8a4f2313f212b0ab1f1d1b42d8a261f863bb3d56449ab52c81f54306020674cd"
+    },
+    {
+      "layer": "severity",
+      "role": "severity v22 technical lock",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_global_severity_layer_v22/RUN03_GLOBAL_SEVERITY_LAYER_V22_LOCK.json",
+      "dst": "03_severity/RUN03_GLOBAL_SEVERITY_LAYER_V22_LOCK.json",
+      "size_bytes": 2981,
+      "sha256": "b894c2b84848d6b8279c15c69aab961b3e3e19971a13c495a3b0d9b734a0a059"
+    },
+    {
+      "layer": "severity",
+      "role": "monthly severity panel",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_global_severity_layer_v22/monthly_global_severity.csv",
+      "dst": "03_severity/monthly_global_severity.csv",
+      "size_bytes": 73131,
+      "sha256": "3818669e311c43eef249355ad2dfe36ba0a2fd223b06d74732250d2ec0deac47"
+    },
+    {
+      "layer": "transmission",
+      "role": "transmission report",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_global_transmission_layer_v1/RUN03_GLOBAL_TRANSMISSION_LAYER_V1_REPORT.md",
+      "dst": "04_transmission/RUN03_GLOBAL_TRANSMISSION_LAYER_V1_REPORT.md",
+      "size_bytes": 9720,
+      "sha256": "22d90165970badcd1906ac106fa0f8468a3f4871e17574d45efd193b4179c9fa"
+    },
+    {
+      "layer": "transmission",
+      "role": "monthly model-derived transmission and canonical final signal source",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_global_transmission_layer_v1/monthly_model_derived_transmission.csv",
+      "dst": "04_transmission/monthly_model_derived_transmission.csv",
+      "size_bytes": 147585,
+      "sha256": "13ad66f321a63ec4d5d60146d1d95964bc49d6b3825cf9908e3089c79c49c1c7"
+    },
+    {
+      "layer": "transmission",
+      "role": "transmission lock",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_global_transmission_layer_v1/RUN03_GLOBAL_TRANSMISSION_LAYER_V1_LOCK.json",
+      "dst": "04_transmission/RUN03_GLOBAL_TRANSMISSION_LAYER_V1_LOCK.json",
+      "size_bytes": 923,
+      "sha256": "bcffe487e4764ee1e103d5fd4f1947abe885dbfad77e8855342cf48bd364a715"
+    },
+    {
+      "layer": "materialization_prep",
+      "role": "materialization prep report",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_materialization_signal_blocks_prep_v2_manifest/RUN03_MATERIALIZATION_SIGNAL_BLOCKS_PREP_V2_MANIFEST_REPORT.md",
+      "dst": "05_materialization/01_prep/RUN03_MATERIALIZATION_SIGNAL_BLOCKS_PREP_V2_MANIFEST_REPORT.md",
+      "size_bytes": 9369,
+      "sha256": "c4b10e98799941ab07c4ea40205e41ee302c9ca2e47c61007f9f1a1061603f18"
+    },
+    {
+      "layer": "materialization_prep",
+      "role": "materialization signal-block prefix dataset",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_materialization_signal_blocks_prep_v2_manifest/materialization_signal_block_prefix_dataset.csv",
+      "dst": "05_materialization/01_prep/materialization_signal_block_prefix_dataset.csv",
+      "size_bytes": 55387,
+      "sha256": "5421515a75b4856151334177d6c8b7cc79a74a3c99ff20a7f54792d132359697"
+    },
+    {
+      "layer": "materialization_prep",
+      "role": "materialization prep lock",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_materialization_signal_blocks_prep_v2_manifest/RUN03_MATERIALIZATION_SIGNAL_BLOCKS_PREP_V2_MANIFEST_LOCK.json",
+      "dst": "05_materialization/01_prep/RUN03_MATERIALIZATION_SIGNAL_BLOCKS_PREP_V2_MANIFEST_LOCK.json",
+      "size_bytes": 719,
+      "sha256": "a98e8b17696666d3755ee08203c321b511aad4d2fc3de578f1f004b558508b8d"
+    },
+    {
+      "layer": "materialization_validation",
+      "role": "leakage-controlled materialization validation report",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_materialization_independent_block_validation_v2/RUN03_MATERIALIZATION_INDEPENDENT_BLOCK_VALIDATION_V2_REPORT.md",
+      "dst": "05_materialization/02_validation/RUN03_MATERIALIZATION_INDEPENDENT_BLOCK_VALIDATION_V2_REPORT.md",
+      "size_bytes": 73727,
+      "sha256": "c234aa10154773f06762dcc7cf627d66116bee646f9addf54185c1e6ebef1323"
+    },
+    {
+      "layer": "materialization_validation",
+      "role": "materialization validation metrics",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_materialization_independent_block_validation_v2/validation_v2_metrics.csv",
+      "dst": "05_materialization/02_validation/validation_v2_metrics.csv",
+      "size_bytes": 6073440,
+      "sha256": "d236dcea6c0ac23a84a7df4dce77f7084ecda1eb18511844facec2f5e042337f"
+    },
+    {
+      "layer": "materialization_validation",
+      "role": "materialization validation decision",
+      "required": true,
+      "status": "COPIED",
+      "src": "run03_materialization_independent_block_validation_v2/validation_v2_decision.csv",
+      "dst": "05_materialization/02_validation/validation_v2_decision.csv",
+      "size_bytes": 1018,
+      "sha256": "750a69b1e79ab286d06731aa242abd37516514e28f53e6ce79ca678a63db3340"
+    },
+    {
+      "layer": "materialization_architecture_selection",
+      "role": "prototype-cosine architecture_selection report",
+      "required": true,
+      "status": "COPIED",
+      "src": "selection_materialization_architecture/RUN03_MATERIALIZATION_ARCHITECTURE_SELECTION_V1_REPORT.md",
+      "dst": "05_materialization/03_architecture_selection/RUN03_MATERIALIZATION_ARCHITECTURE_SELECTION_V1_REPORT.md",
+      "size_bytes": 118384,
+      "sha256": "2e684e006d8e7351d103f7f60c34eef7e69bf03dc2d127ce08702ca5da17250f"
+    },
+    {
+      "layer": "materialization_architecture_selection",
+      "role": "prototype-cosine architecture_selection metrics",
+      "required": true,
+      "status": "COPIED",
+      "src": "selection_materialization_architecture/architecture_selection_150_metrics.csv",
+      "dst": "05_materialization/03_architecture_selection/architecture_selection_150_metrics.csv",
+      "size_bytes": 155779,
+      "sha256": "a4b8f3bd8aabc24f9fb4a4290035fcd3cac1c7e24e6fe9389a6cd449f3918610"
+    },
+    {
+      "layer": "materialization_architecture_selection",
+      "role": "prototype-cosine architecture_selection decision",
+      "required": true,
+      "status": "COPIED",
+      "src": "selection_materialization_architecture/architecture_selection_150_decision.csv",
+      "dst": "05_materialization/03_architecture_selection/architecture_selection_150_decision.csv",
+      "size_bytes": 1089,
+      "sha256": "154450993752d1151dd7da6648ae422b4fbee9dc8d5feb22acd8b5b73ebf126b"
+    }
+  ],
+  "missing_required": [],
+  "artifact_count": 25,
+  "copied_count": 25
+}

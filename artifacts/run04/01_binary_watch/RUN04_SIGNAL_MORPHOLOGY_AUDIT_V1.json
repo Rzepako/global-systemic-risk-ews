@@ -1,0 +1,275 @@
+{
+  "status": "DIAGNOSTIC_COMPLETE_NO_MODEL_CHANGE",
+  "created_at": "2026-07-02T19:21:31",
+  "diagnostic_only": true,
+  "model_changed": false,
+  "threshold_changed": false,
+  "model_or_scoring_executed": false,
+  "input_integrity": {
+    "evaluation_status_complete": true,
+    "protocol_hash_matches_start_lock": true,
+    "snapshot_a_monthly_hash": true,
+    "snapshot_a_event_hash": true,
+    "snapshot_b_monthly_hash": true,
+    "snapshot_b_event_hash": true
+  },
+  "snapshots": {
+    "SNAPSHOT_A": {
+      "morphology": {
+        "calendar_months": 245,
+        "eligible_months": 113,
+        "all_signal_months": 21,
+        "eligible_signal_months": 6,
+        "ineligible_signal_months": 15,
+        "eligible_signal_rate": 0.05309734513274336,
+        "signal_category_counts": {
+          "active_crisis_signal": 10,
+          "precrisis_true_signal": 4,
+          "recovery_signal": 2,
+          "calm_false_alert": 2,
+          "hard_exclusion_signal": 2,
+          "right_censored_signal": 1
+        },
+        "signal_blocks": 17,
+        "isolated_blocks": 14,
+        "isolated_block_share": 0.8235294117647058,
+        "signal_months_in_isolated_blocks": 14,
+        "isolated_signal_month_share": 0.6666666666666666,
+        "median_block_length": 1.0,
+        "max_block_length": 3,
+        "mostly_isolated_by_block_count": true,
+        "month_of_year_counts_all_signals": {
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "7": 2,
+          "8": 1,
+          "9": 1,
+          "10": 1,
+          "11": 1,
+          "12": 12
+        },
+        "month_of_year_counts_eligible_signals": {
+          "4": 1,
+          "7": 1,
+          "12": 4
+        },
+        "eligible_nov_dec_signal_share": 0.6666666666666666,
+        "eligible_nov_dec_calendar_share": 0.17699115044247787,
+        "eligible_nov_dec_concentration_ratio": 3.7666666666666666,
+        "eligible_december_signals": 4
+      },
+      "event_diagnostics": [
+        {
+          "event_id": "EVT_GLB_2007_GFC",
+          "onset": "2007-08-01",
+          "h24_start": "2005-08-01",
+          "h24_end": "2007-07-01",
+          "evaluable_months": 24,
+          "all_signal_months_in_h24": [
+            "2006-07-01",
+            "2006-12-01",
+            "2007-04-01"
+          ],
+          "all_signal_month_count_in_h24": 3,
+          "eligible_signal_months_in_h24": [
+            "2006-07-01",
+            "2006-12-01",
+            "2007-04-01"
+          ],
+          "eligible_signal_month_count_in_h24": 3,
+          "first_signal": "2006-07-01",
+          "lead_months": 13,
+          "hit": true
+        },
+        {
+          "event_id": "EVT_GLB_2010_EURO_DEBT",
+          "onset": "2010-05-01",
+          "h24_start": "2008-05-01",
+          "h24_end": "2010-04-01",
+          "evaluable_months": 10,
+          "all_signal_months_in_h24": [
+            "2008-07-01",
+            "2008-08-01",
+            "2008-10-01",
+            "2008-11-01",
+            "2008-12-01"
+          ],
+          "all_signal_month_count_in_h24": 5,
+          "eligible_signal_months_in_h24": [],
+          "eligible_signal_month_count_in_h24": 0,
+          "first_signal": null,
+          "lead_months": null,
+          "hit": false
+        },
+        {
+          "event_id": "EVT_GLB_2023_BANK_STRESS",
+          "onset": "2023-03-01",
+          "h24_start": "2021-03-01",
+          "h24_end": "2023-02-01",
+          "evaluable_months": 14,
+          "all_signal_months_in_h24": [
+            "2021-12-01",
+            "2022-12-01"
+          ],
+          "all_signal_month_count_in_h24": 2,
+          "eligible_signal_months_in_h24": [
+            "2022-12-01"
+          ],
+          "eligible_signal_month_count_in_h24": 1,
+          "first_signal": "2022-12-01",
+          "lead_months": 3,
+          "hit": true
+        }
+      ],
+      "false_alert_blocks": 2,
+      "random_dot": {
+        "snapshot": "SNAPSHOT_A",
+        "diagnostic_only": true,
+        "random_seed": 20260702,
+        "simulations": 100000,
+        "eligible_months": 113,
+        "eligible_signals_placed": 6,
+        "positive_months": 48,
+        "observed_positive_month_hits": 4,
+        "observed_event_coverage": 2,
+        "tested_event_count": 3,
+        "random_mean_positive_month_hits": 2.54623,
+        "random_mean_event_coverage": 1.75891,
+        "diagnostic_probability_positive_hits_ge_observed": 0.21032,
+        "diagnostic_probability_event_coverage_ge_observed": 0.64436,
+        "diagnostic_probability_joint_ge_observed": 0.19848,
+        "interpretation_limit": "Monte Carlo random-dot diagnostic; not a formal p-value."
+      }
+    },
+    "SNAPSHOT_B": {
+      "morphology": {
+        "calendar_months": 221,
+        "eligible_months": 88,
+        "all_signal_months": 36,
+        "eligible_signal_months": 11,
+        "ineligible_signal_months": 25,
+        "eligible_signal_rate": 0.125,
+        "signal_category_counts": {
+          "deployment_embargo_signal": 12,
+          "active_crisis_signal": 7,
+          "calm_false_alert": 6,
+          "precrisis_true_signal": 5,
+          "recovery_signal": 4,
+          "hard_exclusion_signal": 2
+        },
+        "signal_blocks": 27,
+        "isolated_blocks": 19,
+        "isolated_block_share": 0.7037037037037037,
+        "signal_months_in_isolated_blocks": 19,
+        "isolated_signal_month_share": 0.5277777777777778,
+        "median_block_length": 1.0,
+        "max_block_length": 3,
+        "mostly_isolated_by_block_count": true,
+        "month_of_year_counts_all_signals": {
+          "1": 4,
+          "2": 2,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 1,
+          "7": 2,
+          "8": 2,
+          "9": 3,
+          "10": 4,
+          "12": 12
+        },
+        "month_of_year_counts_eligible_signals": {
+          "1": 2,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "9": 1,
+          "10": 1,
+          "12": 4
+        },
+        "eligible_nov_dec_signal_share": 0.36363636363636365,
+        "eligible_nov_dec_calendar_share": 0.18181818181818182,
+        "eligible_nov_dec_concentration_ratio": 2.0,
+        "eligible_december_signals": 4
+      },
+      "event_diagnostics": [
+        {
+          "event_id": "EVT_GLB_2010_EURO_DEBT",
+          "onset": "2010-05-01",
+          "h24_start": "2008-05-01",
+          "h24_end": "2010-04-01",
+          "evaluable_months": 9,
+          "all_signal_months_in_h24": [
+            "2008-07-01",
+            "2008-08-01",
+            "2008-10-01",
+            "2008-12-01",
+            "2009-01-01",
+            "2009-04-01",
+            "2009-10-01",
+            "2010-01-01",
+            "2010-04-01"
+          ],
+          "all_signal_month_count_in_h24": 9,
+          "eligible_signal_months_in_h24": [
+            "2009-10-01",
+            "2010-01-01",
+            "2010-04-01"
+          ],
+          "eligible_signal_month_count_in_h24": 3,
+          "first_signal": "2009-10-01",
+          "lead_months": 7,
+          "hit": true
+        },
+        {
+          "event_id": "EVT_GLB_2023_BANK_STRESS",
+          "onset": "2023-03-01",
+          "h24_start": "2021-03-01",
+          "h24_end": "2023-02-01",
+          "evaluable_months": 14,
+          "all_signal_months_in_h24": [
+            "2021-12-01",
+            "2022-12-01",
+            "2023-01-01"
+          ],
+          "all_signal_month_count_in_h24": 3,
+          "eligible_signal_months_in_h24": [
+            "2022-12-01",
+            "2023-01-01"
+          ],
+          "eligible_signal_month_count_in_h24": 2,
+          "first_signal": "2022-12-01",
+          "lead_months": 3,
+          "hit": true
+        }
+      ],
+      "false_alert_blocks": 5,
+      "random_dot": {
+        "snapshot": "SNAPSHOT_B",
+        "diagnostic_only": true,
+        "random_seed": 20260703,
+        "simulations": 100000,
+        "eligible_months": 88,
+        "eligible_signals_placed": 11,
+        "positive_months": 23,
+        "observed_positive_month_hits": 5,
+        "observed_event_coverage": 2,
+        "tested_event_count": 2,
+        "random_mean_positive_month_hits": 2.87534,
+        "random_mean_event_coverage": 1.59063,
+        "diagnostic_probability_positive_hits_ge_observed": 0.11925,
+        "diagnostic_probability_event_coverage_ge_observed": 0.61762,
+        "diagnostic_probability_joint_ge_observed": 0.11274,
+        "interpretation_limit": "Monte Carlo random-dot diagnostic; not a formal p-value."
+      }
+    }
+  },
+  "output_hashes": {
+    "snapshot_a_signal_blocks.csv": "4efe4dbac6dad4ef6a8bbe59412efa1829261090ce68f14e008cc5ea29730a6a",
+    "snapshot_b_signal_blocks.csv": "3edc6593f9682941222b777ede47fac1054012a5eb4f624ef109214fcaf01348",
+    "snapshot_a_false_alert_blocks.csv": "403bba570678d947f9f8de5b269fcb4bcc66ef645761f26a9692192daaf973f3",
+    "snapshot_b_false_alert_blocks.csv": "805775335088386e473462f9b733e3fcc09de466cf50840e2e9cb91d11cf8760",
+    "snapshot_signal_random_dot_diagnostic.csv": "2d15ad3a75eb9220ea6486b410e5950090ab021d9911d5b20c84a2d4f5f8c023"
+  }
+}

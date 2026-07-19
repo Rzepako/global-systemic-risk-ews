@@ -1,0 +1,195 @@
+{
+  "protocol_id": "RUN04_GLOBAL_FROZEN_OOF_PROTOCOL_LOCK_V1",
+  "status": "LOCKED_NO_EXECUTION_AUTHORIZATION",
+  "created_at": "2026-07-02T18:49:28",
+  "scope": "binary calm/signal chronological score-once audit; no severity/transmission/materialization in this run",
+  "claim_ceiling": "EXTERNAL_STYLE_CHRONOLOGICAL_HOLDOUT_AUDIT",
+  "source_contract": {
+    "frozen_architecture_lock": "RUN03_OOF_WINNING_ARCHITECTURE_CONTRACT_LOCK.json",
+    "frozen_architecture_sha256": "84ce6ff80f4d66d18c99b5caf82085960d5eabe19755be1512afa06a1292c4b1",
+    "approved_artifact_manifest": "approved_reconstruction_artifacts\\HUMAN_APPROVED_ARTIFACTS_MANIFEST.csv",
+    "approved_artifact_manifest_sha256": "b01fe83bb2bc8f8a7945b85ae0739ca9a49bd5b4836209bcddec3df1d9da96b5",
+    "sufficiency_audit": "RUN04_APPROVED_ARTIFACTS_SUFFICIENCY_AUDIT_V1.json",
+    "sufficiency_audit_sha256": "b3f9696ff76dc835658e210ca758ff1209d06467cdf59ab868c667744cf00e03",
+    "source_lock": "01_source_lock\\run03_pipeline_source_manifest.json",
+    "source_lock_sha256": "176ad06f9bdb9797edff0a80e80e69fbb04f6ca6438ae659e20b7168bf441f69"
+  },
+  "target_contract": {
+    "type": "policy9 target + strict6 evaluation",
+    "policy_path": "approved_reconstruction_artifacts\\target_contract\\registry_policy_v2.json",
+    "policy_sha256": "2eb538a2f046c218fd27fb16405feec03a1f15817f8ee517051e6e51dd944271",
+    "event_registry_path": "approved_reconstruction_artifacts/target_contract/registries_event_registry_v2.csv",
+    "event_registry_sha256": "748985b25603e482b55ef708344a976544326a81c2215967e954ea3a40e169e0",
+    "policy9_included_events": [
+      "EVT_GLB_1982_LATAM_DEBT",
+      "EVT_GLB_1990_NORDIC_BANKING",
+      "EVT_GLB_1992_ERM",
+      "EVT_GLB_1994_TEQUILA",
+      "EVT_GLB_1997_ASIAN",
+      "EVT_GLB_1998_RUSSIA_LTCM",
+      "EVT_GLB_2007_GFC",
+      "EVT_GLB_2010_EURO_DEBT",
+      "EVT_GLB_2023_BANK_STRESS"
+    ],
+    "strict6_evaluation_events": [
+      "EVT_GLB_1990_NORDIC_BANKING",
+      "EVT_GLB_1994_TEQUILA",
+      "EVT_GLB_1997_ASIAN",
+      "EVT_GLB_2007_GFC",
+      "EVT_GLB_2010_EURO_DEBT",
+      "EVT_GLB_2023_BANK_STRESS"
+    ],
+    "effective_positive_attribution_events": [
+      "EVT_GLB_1982_LATAM_DEBT",
+      "EVT_GLB_1990_NORDIC_BANKING",
+      "EVT_GLB_1994_TEQUILA",
+      "EVT_GLB_1997_ASIAN",
+      "EVT_GLB_2007_GFC",
+      "EVT_GLB_2010_EURO_DEBT",
+      "EVT_GLB_2023_BANK_STRESS"
+    ],
+    "zero_separate_attribution_events": [
+      "EVT_GLB_1992_ERM",
+      "EVT_GLB_1998_RUSSIA_LTCM"
+    ],
+    "horizon_months": 24,
+    "recovery_months": 24,
+    "hard_exclusions": {
+      "covid": [
+        "2020-03-01",
+        "2021-12-01"
+      ],
+      "dotcom": [
+        "2000-03-01",
+        "2002-10-01"
+      ]
+    },
+    "covid_role": "diagnostic-only and hard exclusion; never positive target",
+    "precedence": [
+      "hard_exclusion",
+      "active_crisis",
+      "included_event_precrisis_positive",
+      "recovery",
+      "calm"
+    ]
+  },
+  "feature_contract": {
+    "panel": "variable_directional_v1_A",
+    "panel_path": "approved_reconstruction_artifacts\\feature_contract\\feature_build\\variable_directional_v1_A.pkl",
+    "panel_sha256": "22b874e893c15519f2f06196e62316e9779ba9fbbd12707a033adebd017644d8",
+    "panel_rows": 732,
+    "panel_columns": 108,
+    "panel_date_min": "1965-01-01",
+    "panel_date_max": "2025-12-01",
+    "same_panel_for_both_snapshots": true,
+    "reason": "Frozen source lock selects snapshot A; using it for both snapshots isolates the GFC label-update effect and prevents future feature-availability expansion.",
+    "feature_universe": "market_banking_change_mean",
+    "selected_columns": [
+      "v01_change_risk_mean",
+      "v02_change_risk_mean",
+      "v03_change_risk_mean",
+      "v04_change_risk_mean",
+      "v05_change_risk_mean",
+      "v06_change_risk_mean",
+      "v07_change_risk_mean",
+      "v09_change_risk_mean",
+      "v11_change_risk_mean",
+      "v12_change_risk_mean"
+    ],
+    "interaction_policy": "fold-local top_pairs_k4",
+    "raw": false,
+    "stack": "none"
+  },
+  "model": {
+    "model_id": "ablogit_market_banking_change_mean_top_pairs_k4_elasticnet_C0.1_r0.8",
+    "family": "logistic elastic-net",
+    "C": 0.1,
+    "l1_ratio": 0.8,
+    "class_weight": null,
+    "solver": "saga",
+    "max_iter": 15000,
+    "seed": 42,
+    "imputation": "training median",
+    "scaling": "StandardScaler fit on training only"
+  },
+  "score_policy": {
+    "transform": "training empirical CDF",
+    "threshold": 0.675,
+    "signal_rate_policy_cap": 0.4,
+    "threshold_reselection": false,
+    "cap_action": "report pass/fail only; never alter threshold after scoring"
+  },
+  "snapshots": {
+    "SNAPSHOT_A": {
+      "interpretation": "pre-GFC information state",
+      "fit_start": "1981-01-01",
+      "fit_end": "2003-07-01",
+      "calibration_start": "2003-08-01",
+      "calibration_end": "2005-07-01",
+      "calibration_use": "information barrier only; no threshold selection, no label-driven calibration and no CDF fitting",
+      "score_start": "2005-08-01",
+      "score_end": "2025-12-01",
+      "test_events": [
+        "EVT_GLB_2007_GFC",
+        "EVT_GLB_2010_EURO_DEBT",
+        "EVT_GLB_2023_BANK_STRESS"
+      ]
+    },
+    "SNAPSHOT_B": {
+      "interpretation": "post-GFC expert label update",
+      "fit_start": "1981-01-01",
+      "fit_end": "2007-07-01",
+      "deployment_embargo_start": "2007-08-01",
+      "deployment_embargo_end": "2009-07-01",
+      "score_start": "2007-08-01",
+      "score_end": "2025-12-01",
+      "test_events": [
+        "EVT_GLB_2010_EURO_DEBT",
+        "EVT_GLB_2023_BANK_STRESS"
+      ]
+    }
+  },
+  "right_censored": [
+    "2025-06-01",
+    "2025-12-01"
+  ],
+  "common_comparison": {
+    "start": "2009-08-01",
+    "end": "2025-12-01",
+    "events": [
+      "EVT_GLB_2010_EURO_DEBT",
+      "EVT_GLB_2023_BANK_STRESS"
+    ]
+  },
+  "leakage_guards": {
+    "fit_preprocessing_selection_cdf_training_only": true,
+    "holdout_labels_for_evaluation_only": true,
+    "forbidden_predictive_tokens": [
+      "event_id",
+      "event_name",
+      "event_label",
+      "event_family",
+      "crisis_family",
+      "onset",
+      "lead",
+      "future",
+      "target",
+      "label",
+      "materialization",
+      "transmission",
+      "severity",
+      "fold_outcome"
+    ]
+  },
+  "runner": {
+    "path": "run04_global_frozen_oof_exact_runner_v1.py",
+    "sha256_at_protocol_lock": "498fe35e15d1e1d72c333f33bd9eb65303aa471137df2045b06c60443e61d34d",
+    "dry_mode": "--mode dry-run",
+    "score_once_mode": "--mode execute-score-once",
+    "authorization_token": "AKCEPTUJE RUN04 GLOBAL FROZEN OOF SCORE-ONCE V1",
+    "output_directory": "run04_global_frozen_oof_score_once_v1"
+  },
+  "execution_authorized": false,
+  "training_executed_at_lock_time": false,
+  "holdout_scored_at_lock_time": false
+}

@@ -1,0 +1,7 @@
+{
+  "status": "READY_FOR_MATERIALIZATION_PROTOTYPE_COSINE_SCORE_ONCE_AUTHORIZATION",
+  "runner_sha256": "b3cff1a1eb2c2917bf3b24048e5d76c4a82fe342a3a3437c97f28bb1b0d9e3b4",
+  "protocol_sha256": "f05444cccce9559ac75b0d70ed0dd486caa1669bf5831c21fb13a37f913e49e2",
+  "dry_audit_sha256": "c0e3e18fe88b589437e3c124a0bbe6c802fc0e21d3b0cff555c8d2d2eb1d5180",
+  "execution_authorized": false
+}

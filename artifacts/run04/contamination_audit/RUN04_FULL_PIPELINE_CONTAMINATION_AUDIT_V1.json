@@ -1,0 +1,228 @@
+{
+  "audit_id": "RUN04_FULL_PIPELINE_CONTAMINATION_AUDIT_V1",
+  "created_at": "2026-07-02T20:37:18.552272+00:00",
+  "models_trained": false,
+  "predictions_regenerated": false,
+  "outputs_altered": false,
+  "all_inventory_inputs_exist": true,
+  "all_final_output_hashes_match": true,
+  "statuses": {
+    "binary_watch": "CLEAN_NO_OOF_DATA_CONTAMINATION",
+    "severity_alert": "CLEAN_NO_OOF_DATA_CONTAMINATION",
+    "transmission_attribution": "CLEAN_NO_OOF_DATA_CONTAMINATION",
+    "training_side_prototypes": "CLEAN_NO_OOF_DATA_CONTAMINATION",
+    "materialization": "CLEAN_NO_OOF_DATA_CONTAMINATION",
+    "cross_layer_pipeline_order": "CLEAN_NO_OOF_DATA_CONTAMINATION",
+    "full_pipeline": "PIPELINE_CLEAN_NO_OOF_DATA_CONTAMINATION"
+  },
+  "oof_data_observation": {
+    "oof_derived_file_seen": "selected_model_contract/oof_top01_6d70362b75859e50.csv",
+    "use": "binary dry-audit metadata identity check only",
+    "execute_path_use": false,
+    "contamination": false,
+    "reason": "execute-score-once does not call dry_checks and no OOF values enter fit, preprocessing, CDF, scoring or evaluation."
+  },
+  "lock_hash_checks": [
+    {
+      "layer": "binary",
+      "lock": "RUN04_SCORE_ONCE_EVALUATION_LOCK.json",
+      "field": "results.SNAPSHOT_A.monthly_sha256",
+      "artifact": "snapshot_a_monthly_scores.csv",
+      "expected": "c1901ec3b1085b324eb35791c6479f942251ea882a7e9021ac5fc81779ab49f7",
+      "observed": "c1901ec3b1085b324eb35791c6479f942251ea882a7e9021ac5fc81779ab49f7",
+      "match": true
+    },
+    {
+      "layer": "binary",
+      "lock": "RUN04_SCORE_ONCE_EVALUATION_LOCK.json",
+      "field": "results.SNAPSHOT_B.monthly_sha256",
+      "artifact": "snapshot_b_monthly_scores.csv",
+      "expected": "c3f727d9b5400d6f06e68678f2d1512c7b9074f876370b9e6138e0f362420a2b",
+      "observed": "c3f727d9b5400d6f06e68678f2d1512c7b9074f876370b9e6138e0f362420a2b",
+      "match": true
+    },
+    {
+      "layer": "severity",
+      "lock": "RUN04_SEVERITY_V22_SCORE_ONCE_LOCK.json",
+      "field": "results.SNAPSHOT_A.monthly_sha256",
+      "artifact": "snapshot_a_severity_monthly.csv",
+      "expected": "17bdb4af4b1686faf72e2f603f582ecb890d3ee1b1748211c4e18993273a9830",
+      "observed": "17bdb4af4b1686faf72e2f603f582ecb890d3ee1b1748211c4e18993273a9830",
+      "match": true
+    },
+    {
+      "layer": "severity",
+      "lock": "RUN04_SEVERITY_V22_SCORE_ONCE_LOCK.json",
+      "field": "results.SNAPSHOT_B.monthly_sha256",
+      "artifact": "snapshot_b_severity_monthly.csv",
+      "expected": "ba8deb9c49c5bc1eab46236d23cbda43a734d23205ac7963b16b116fb27ddb3d",
+      "observed": "ba8deb9c49c5bc1eab46236d23cbda43a734d23205ac7963b16b116fb27ddb3d",
+      "match": true
+    },
+    {
+      "layer": "transmission",
+      "lock": "RUN04_TRANSMISSION_ATTRIBUTION_SCORE_ONCE_LOCK.json",
+      "field": "results.SNAPSHOT_A.monthly_sha256",
+      "artifact": "snapshot_a_transmission_monthly.csv",
+      "expected": "95e0b3b49be3817e457688684cc66caa1fd581bc091be139bb1ddd052fb21433",
+      "observed": "95e0b3b49be3817e457688684cc66caa1fd581bc091be139bb1ddd052fb21433",
+      "match": true
+    },
+    {
+      "layer": "transmission",
+      "lock": "RUN04_TRANSMISSION_ATTRIBUTION_SCORE_ONCE_LOCK.json",
+      "field": "results.SNAPSHOT_A.feature_contributions_sha256",
+      "artifact": "snapshot_a_transmission_feature_contributions.csv",
+      "expected": "9bb26735dc4fdc4cca7740a530170b117ea6136fc2f1bb9c2c809eab21d7d2fb",
+      "observed": "9bb26735dc4fdc4cca7740a530170b117ea6136fc2f1bb9c2c809eab21d7d2fb",
+      "match": true
+    },
+    {
+      "layer": "transmission",
+      "lock": "RUN04_TRANSMISSION_ATTRIBUTION_SCORE_ONCE_LOCK.json",
+      "field": "results.SNAPSHOT_B.monthly_sha256",
+      "artifact": "snapshot_b_transmission_monthly.csv",
+      "expected": "6604bfaa2367a77a5b65224ae6f783168e1f970cad79dbb195b1e8f4c66cc9b9",
+      "observed": "6604bfaa2367a77a5b65224ae6f783168e1f970cad79dbb195b1e8f4c66cc9b9",
+      "match": true
+    },
+    {
+      "layer": "transmission",
+      "lock": "RUN04_TRANSMISSION_ATTRIBUTION_SCORE_ONCE_LOCK.json",
+      "field": "results.SNAPSHOT_B.feature_contributions_sha256",
+      "artifact": "snapshot_b_transmission_feature_contributions.csv",
+      "expected": "59122f0d404027c5db7bd34106358c0b88351f3932cf421c76c67ac242941dfb",
+      "observed": "59122f0d404027c5db7bd34106358c0b88351f3932cf421c76c67ac242941dfb",
+      "match": true
+    },
+    {
+      "layer": "training_side_prototypes",
+      "lock": "RUN04_MATERIALIZATION_TRAINING_SIDE_SIGNATURE_PREP_LOCK.json",
+      "field": "signatures_sha256",
+      "artifact": "run04_training_side_prototype_signatures.csv",
+      "expected": "e7046e760f9fb1fbfbd294f7105a6a4454d1f671c70dc449eb855132a6681550",
+      "observed": "e7046e760f9fb1fbfbd294f7105a6a4454d1f671c70dc449eb855132a6681550",
+      "match": true
+    },
+    {
+      "layer": "training_side_prototypes",
+      "lock": "RUN04_MATERIALIZATION_TRAINING_SIDE_SIGNATURE_PREP_LOCK.json",
+      "field": "contributions_sha256",
+      "artifact": "run04_training_side_prototype_contributions_long.csv",
+      "expected": "27424cd80fc17941377e3a9b3667ddda630dd5a3c7bf5d55d61c09b8960540a9",
+      "observed": "27424cd80fc17941377e3a9b3667ddda630dd5a3c7bf5d55d61c09b8960540a9",
+      "match": true
+    },
+    {
+      "layer": "training_side_prototypes",
+      "lock": "RUN04_MATERIALIZATION_TRAINING_SIDE_SIGNATURE_PREP_LOCK.json",
+      "field": "windows_sha256",
+      "artifact": "run04_training_side_prototype_event_windows.csv",
+      "expected": "8d79fde5eb3603574e847603f71de7c3ad126e23b63caf2cbbcf69cd88fd5554",
+      "observed": "8d79fde5eb3603574e847603f71de7c3ad126e23b63caf2cbbcf69cd88fd5554",
+      "match": true
+    },
+    {
+      "layer": "materialization",
+      "lock": "RUN04_MATERIALIZATION_PROTOTYPE_COSINE_SCORE_ONCE_LOCK.json",
+      "field": "result_sha256",
+      "artifact": "run04_materialization_holdout_predictions.csv",
+      "expected": "3fa8fed3588b98786c14bdb02fdbc7a98d33c6c8ff14598be11ce816ccbdd752",
+      "observed": "3fa8fed3588b98786c14bdb02fdbc7a98d33c6c8ff14598be11ce816ccbdd752",
+      "match": true
+    },
+    {
+      "layer": "binary_execution_chain",
+      "lock": "SCORE_ONCE_START_LOCK.json",
+      "field": "protocol_sha256",
+      "artifact": "RUN04_GLOBAL_FROZEN_OOF_PROTOCOL_LOCK_V1.json",
+      "expected": "f1e95bc5a1f05e452c4c0895718a3a169653d73e335856c8e2aa024a533d8e52",
+      "observed": "f1e95bc5a1f05e452c4c0895718a3a169653d73e335856c8e2aa024a533d8e52",
+      "match": true
+    },
+    {
+      "layer": "binary_execution_chain",
+      "lock": "SCORE_ONCE_START_LOCK.json",
+      "field": "runner_sha256",
+      "artifact": "run04_global_frozen_oof_exact_runner_v1.py",
+      "expected": "498fe35e15d1e1d72c333f33bd9eb65303aa471137df2045b06c60443e61d34d",
+      "observed": "498fe35e15d1e1d72c333f33bd9eb65303aa471137df2045b06c60443e61d34d",
+      "match": true
+    },
+    {
+      "layer": "severity_execution_chain",
+      "lock": "RUN04_SEVERITY_V22_SCORE_ONCE_LOCK.json",
+      "field": "protocol_sha256",
+      "artifact": "RUN04_SEVERITY_V22_PROTOCOL_LOCK_V1.json",
+      "expected": "30096fe28c2248617b469b07c331ff9d2c8417891eceb234b599ae5586933a76",
+      "observed": "30096fe28c2248617b469b07c331ff9d2c8417891eceb234b599ae5586933a76",
+      "match": true
+    },
+    {
+      "layer": "severity_execution_chain",
+      "lock": "RUN04_SEVERITY_V22_SCORE_ONCE_LOCK.json",
+      "field": "runner_sha256",
+      "artifact": "run04_severity_v22_exact_runner_v1.py",
+      "expected": "d4b27a7111677930c9c49bc0ee49ba0068205acd6c54220e5c7b5d9b36dc9043",
+      "observed": "d4b27a7111677930c9c49bc0ee49ba0068205acd6c54220e5c7b5d9b36dc9043",
+      "match": true
+    },
+    {
+      "layer": "transmission_execution_chain",
+      "lock": "RUN04_TRANSMISSION_ATTRIBUTION_SCORE_ONCE_LOCK.json",
+      "field": "protocol_sha256",
+      "artifact": "RUN04_TRANSMISSION_ATTRIBUTION_PROTOCOL_LOCK_V1.json",
+      "expected": "89a6039df45fb857f934688e5737e57dd4bd950181f70d1d4f59d969cb920d10",
+      "observed": "89a6039df45fb857f934688e5737e57dd4bd950181f70d1d4f59d969cb920d10",
+      "match": true
+    },
+    {
+      "layer": "transmission_execution_chain",
+      "lock": "RUN04_TRANSMISSION_ATTRIBUTION_SCORE_ONCE_LOCK.json",
+      "field": "runner_sha256",
+      "artifact": "run04_transmission_attribution_exact_adapter_v1.py",
+      "expected": "220f1f68174e376191f6845dd9acedfea469543df30d54c93bc5adc7ceafeb32",
+      "observed": "220f1f68174e376191f6845dd9acedfea469543df30d54c93bc5adc7ceafeb32",
+      "match": true
+    },
+    {
+      "layer": "training_side_execution_chain",
+      "lock": "RUN04_MATERIALIZATION_TRAINING_SIDE_SIGNATURE_PREP_LOCK.json",
+      "field": "protocol_sha256",
+      "artifact": "RUN04_MATERIALIZATION_TRAINING_SIDE_SIGNATURE_PREP_PROTOCOL_LOCK_V1.json",
+      "expected": "843e9a2f7b1e2594440bdfd11c40d74e929e95d374fecf9795f0a1bf3cf3af7f",
+      "observed": "843e9a2f7b1e2594440bdfd11c40d74e929e95d374fecf9795f0a1bf3cf3af7f",
+      "match": true
+    },
+    {
+      "layer": "training_side_execution_chain",
+      "lock": "RUN04_MATERIALIZATION_TRAINING_SIDE_SIGNATURE_PREP_LOCK.json",
+      "field": "runner_sha256",
+      "artifact": "run04_materialization_training_side_signature_prep_runner_v1.py",
+      "expected": "47f128d212debc4f808f4d2c35095ee35aaefe21492cce455c9cc46941c4a13c",
+      "observed": "47f128d212debc4f808f4d2c35095ee35aaefe21492cce455c9cc46941c4a13c",
+      "match": true
+    },
+    {
+      "layer": "materialization_execution_chain",
+      "lock": "RUN04_MATERIALIZATION_PROTOTYPE_COSINE_SCORE_ONCE_LOCK.json",
+      "field": "protocol_sha256",
+      "artifact": "RUN04_MATERIALIZATION_PROTOTYPE_COSINE_PROTOCOL_LOCK_V1.json",
+      "expected": "f05444cccce9559ac75b0d70ed0dd486caa1669bf5831c21fb13a37f913e49e2",
+      "observed": "f05444cccce9559ac75b0d70ed0dd486caa1669bf5831c21fb13a37f913e49e2",
+      "match": true
+    },
+    {
+      "layer": "materialization_execution_chain",
+      "lock": "RUN04_MATERIALIZATION_PROTOTYPE_COSINE_SCORE_ONCE_LOCK.json",
+      "field": "runner_sha256",
+      "artifact": "run04_materialization_prototype_cosine_runner_v1.py",
+      "expected": "b3cff1a1eb2c2917bf3b24048e5d76c4a82fe342a3a3437c97f28bb1b0d9e3b4",
+      "observed": "b3cff1a1eb2c2917bf3b24048e5d76c4a82fe342a3a3437c97f28bb1b0d9e3b4",
+      "match": true
+    }
+  ],
+  "builder_provenance_limitation": "Recovered builder/source is methodologically matched; this is not historical exact executed source byte-for-byte proof.",
+  "cross_layer_graph": "Execution order is binary -> severity -> transmission -> training-side prototype prep -> materialization. Data dependencies branch from the locked binary model: transmission labels and severity_class do not feed materialization.",
+  "conclusion": "No Run04 predictive, attribution, severity, prototype or materialization execute path consumed Run03 OOF predictions, scores, contribution rows, signatures or materialization predictions. No holdout event supplied its own prototype label and no future label entered an upstream choice."
+}
